@@ -9,23 +9,22 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:ksw-2026-11-21-ksw-123@calendrier-mma
-DTSTAMP:20261113T092105Z
+DTSTAMP:20261116T060341Z
 DTSTART:20261121T190000Z
 DTEND:20261121T220000Z
-SUMMARY:[KSW] KSW 123 : Bartosinski vs. Lopaczyk
+SUMMARY:[KSW] KSW 123 : Mircea vs. Held
 LOCATION:Netto Arena\, Szczecin\, Pologne
-DESCRIPTION:Bartosinski vs. Lopaczyk\nMain card : 20h00 (estimée) — RM
- C Sport\n\nMain event : Adrian Bartosinski vs Tymoteusz Lopaczyk (Poids m
- i-moyens ★ titre)\nCo-main : Valeriu Mircea vs Marcin Held (Poids lége
- rs ★ titre)\nMadars Bertholds-Fleminas vs Mateusz Pawlik (Poids mi-moye
- ns)\nTomasz Romanowski vs Igor Michaliszyn (Poids moyens)\nArtur Szczepan
- iak vs Michal Hir (174lb Catchweight)\nAlain Van De Merckt vs Szymon Herr
- mann (Poids moyens)\nhttps://www.sherdog.com/events/KSW-123-Bartosinski-v
- s-Lopaczyk-114428
+DESCRIPTION:Mircea vs. Held\nMain card : 20h00 (estimée) — RMC Sport\n
+ \nMain event : Valeriu Mircea vs Marcin Held (Poids légers ★ titre)\nC
+ o-main : Marian Ziolkowski vs Roman Szymanski (Poids mi-moyens)\nMadars B
+ ertholds-Fleminas vs Mateusz Pawlik (Poids mi-moyens)\nArtur Szczepaniak 
+ vs Arbi Dzhambulatov (174lb Catchweight)\nAlain Van De Merckt vs Szymon H
+ errmann (Poids moyens)\nWojciech Kawa vs Oleksandr Moisa (Poids légers)\
+ nhttps://www.sherdog.com/events/KSW-123-Mircea-vs-Held-114428
 END:VEVENT
 BEGIN:VEVENT
 UID:ksw-2026-12-19-ksw-124@calendrier-mma
-DTSTAMP:20261113T092105Z
+DTSTAMP:20261116T060341Z
 DTSTART:20261219T190000Z
 DTEND:20261219T220000Z
 SUMMARY:[KSW] KSW 124 : Pawlak vs. Kuberski

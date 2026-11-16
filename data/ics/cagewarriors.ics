@@ -8,40 +8,24 @@ X-WR-TIMEZONE:Europe/Paris
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:cagewarriors-2026-11-14-cage-warriors-213@calendrier-mma
-DTSTAMP:20261113T092105Z
-DTSTART:20261114T180000Z
-DTEND:20261114T230000Z
-SUMMARY:[Cage Warriors] Cage Warriors 213 : London
-LOCATION:BBC Studioworks Television Centre\, London\, Angleterre
-DESCRIPTION:London\nPrelims : 19h00 (estimée) — UFC Fight Pass\nMain c
- ard : 21h00 (estimée) — RMC Sport\, UFC Fight Pass\n\nMain event : Nik
-  Bagley vs Bruno Souza (Poids plumes ★ titre)\nCo-main : Jawany Scott v
- s Willians Nogueira (Poids mouches ★ titre)\nTariq Pell vs Wellington L
- opes (161lb Catchweight)\nShirzad Qadrian vs Manoel Costa (Poids coqs)\nS
- teven Hill vs Sado Ucar (Poids mi-moyens)\nOllie Sarwa vs Ieuan Mackenzie
-  (140lb Catchweight)\nhttps://www.sherdog.com/events/CW-213-Cage-Warriors
- -213-London-114779
-END:VEVENT
-BEGIN:VEVENT
 UID:cagewarriors-2026-11-27-cage-warriors-214@calendrier-mma
-DTSTAMP:20261113T092105Z
+DTSTAMP:20261116T060341Z
 DTSTART:20261127T180000Z
 DTEND:20261127T230000Z
 SUMMARY:[Cage Warriors] Cage Warriors 214 : Unplugged
 LOCATION:BEC Arena\, Manchester\, Angleterre
 DESCRIPTION:Unplugged\nPrelims : 19h00 (estimée) — UFC Fight Pass\nMai
  n card : 21h00 (estimée) — RMC Sport\, UFC Fight Pass\n\nMain event : 
- Alexander Loof vs Oscar Ownsworth (Poids plumes)\nCo-main : Tanio Pagliar
- iccio vs Igor Wojtas (Poids mouches)\nJordan O'Neill vs Christopher Bajo 
- (Poids mi-moyens)\nElsa Cerezo vs Chloe Crozier (Poids mouches)\nNathanae
- l Woods vs Angelo Maria Terenzio (Poids mouches)\nCraig Rawlins vs Graham
-  Sheehan (Poids moyens)\nhttps://www.sherdog.com/events/CW-214-Cage-Warri
- ors-214-Unplugged-114549
+ Alexander Loof vs Oscar Ownsworth (Poids plumes)\nCo-main : Michael Pagan
+ i vs Yusuf Ali-Taleb (Poids mi-moyens)\nTanio Pagliariccio vs Igor Wojtas
+  (Poids mouches)\nJordan O'Neill vs Christopher Bajo (Poids mi-moyens)\nE
+ lsa Cerezo vs Chloe Crozier (Poids mouches)\nNathanael Woods vs Angelo Ma
+ ria Terenzio (Poids mouches)\nhttps://www.sherdog.com/events/CW-214-Cage-
+ Warriors-214-Unplugged-114549
 END:VEVENT
 BEGIN:VEVENT
 UID:cagewarriors-2026-11-28-cage-warriors-215@calendrier-mma
-DTSTAMP:20261113T092105Z
+DTSTAMP:20261116T060341Z
 DTSTART:20261128T180000Z
 DTEND:20261128T230000Z
 SUMMARY:[Cage Warriors] Cage Warriors 215 : Manchester
@@ -52,12 +36,12 @@ DESCRIPTION:Manchester\nPrelims : 19h00 (estimée) — UFC Fight Pass\nMa
   Ingram vs Steffen Rossevatn (Poids mi-moyens)\nOmiel Brown vs Konstantin
  os Ntelis (Poids légers)\nNathan Fletcher vs Anderson Souza Soares (Poid
  s coqs)\nAdam Cullen vs Jefferson Andre (Poids légers)\nJack Humphries v
- s Alexandros Moumtzis (Poids coqs)\nhttps://www.sherdog.com/events/CW-215
+ s Joao Antonio (140lb Catchweight)\nhttps://www.sherdog.com/events/CW-215
  -Cage-Warriors-215-Manchester-114550
 END:VEVENT
 BEGIN:VEVENT
 UID:cagewarriors-2026-12-05-cage-warriors-216@calendrier-mma
-DTSTAMP:20261113T092105Z
+DTSTAMP:20261116T060341Z
 DTSTART:20261205T180000Z
 DTEND:20261205T230000Z
 SUMMARY:[Cage Warriors] Cage Warriors 216 : Newcastle
@@ -73,7 +57,7 @@ DESCRIPTION:Newcastle\nPrelims : 19h00 (estimée) — UFC Fight Pass\nMai
 END:VEVENT
 BEGIN:VEVENT
 UID:cagewarriors-2027-04-03-cage-warriors@calendrier-mma
-DTSTAMP:20261113T092105Z
+DTSTAMP:20261116T060341Z
 DTSTART:20270403T160000Z
 DTEND:20270403T210000Z
 SUMMARY:[Cage Warriors] Cage Warriors : Seville
