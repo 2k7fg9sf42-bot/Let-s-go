@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:cagewarriors-2026-11-27-cage-warriors-214@calendrier-mma
-DTSTAMP:20261116T060341Z
+DTSTAMP:20261123T060252Z
 DTSTART:20261127T180000Z
 DTEND:20261127T230000Z
 SUMMARY:[Cage Warriors] Cage Warriors 214 : Unplugged
@@ -19,13 +19,13 @@ DESCRIPTION:Unplugged\nPrelims : 19h00 (estimée) — UFC Fight Pass\nMai
  Alexander Loof vs Oscar Ownsworth (Poids plumes)\nCo-main : Michael Pagan
  i vs Yusuf Ali-Taleb (Poids mi-moyens)\nTanio Pagliariccio vs Igor Wojtas
   (Poids mouches)\nJordan O'Neill vs Christopher Bajo (Poids mi-moyens)\nE
- lsa Cerezo vs Chloe Crozier (Poids mouches)\nNathanael Woods vs Angelo Ma
- ria Terenzio (Poids mouches)\nhttps://www.sherdog.com/events/CW-214-Cage-
- Warriors-214-Unplugged-114549
+ lsa Cerezo vs Chloe Crozier (Poids mouches)\nJake McHugh vs Lior Yasnogor
+ odsky (Poids plumes)\nhttps://www.sherdog.com/events/CW-214-Cage-Warriors
+ -214-Unplugged-114549
 END:VEVENT
 BEGIN:VEVENT
 UID:cagewarriors-2026-11-28-cage-warriors-215@calendrier-mma
-DTSTAMP:20261116T060341Z
+DTSTAMP:20261123T060252Z
 DTSTART:20261128T180000Z
 DTEND:20261128T230000Z
 SUMMARY:[Cage Warriors] Cage Warriors 215 : Manchester
@@ -33,15 +33,15 @@ LOCATION:BEC Arena\, Manchester\, Angleterre
 DESCRIPTION:Manchester\nPrelims : 19h00 (estimée) — UFC Fight Pass\nMa
  in card : 21h00 (estimée) — RMC Sport\, UFC Fight Pass\n\nMain event :
   Ieuan Davies vs Jordan Vucenic (Poids légers ★ titre)\nCo-main : Shay
-  Ingram vs Steffen Rossevatn (Poids mi-moyens)\nOmiel Brown vs Konstantin
- os Ntelis (Poids légers)\nNathan Fletcher vs Anderson Souza Soares (Poid
- s coqs)\nAdam Cullen vs Jefferson Andre (Poids légers)\nJack Humphries v
- s Joao Antonio (140lb Catchweight)\nhttps://www.sherdog.com/events/CW-215
- -Cage-Warriors-215-Manchester-114550
+  Ingram vs Steffen Rossevatn (Poids mi-moyens)\nTeddy Adlington-Stringer 
+ vs Stefano Catacoli (Poids légers)\nNathan Fletcher vs Anderson Souza So
+ ares (Poids coqs)\nAdam Cullen vs Jefferson Andre (Poids légers)\nJack H
+ umphries vs Joao Antonio (140lb Catchweight)\nhttps://www.sherdog.com/eve
+ nts/CW-215-Cage-Warriors-215-Manchester-114550
 END:VEVENT
 BEGIN:VEVENT
 UID:cagewarriors-2026-12-05-cage-warriors-216@calendrier-mma
-DTSTAMP:20261116T060341Z
+DTSTAMP:20261123T060252Z
 DTSTART:20261205T180000Z
 DTEND:20261205T230000Z
 SUMMARY:[Cage Warriors] Cage Warriors 216 : Newcastle
@@ -49,15 +49,15 @@ LOCATION:Vertu Motors Arena\, Newcastle upon Tyne\, Angleterre
 DESCRIPTION:Newcastle\nPrelims : 19h00 (estimée) — UFC Fight Pass\nMai
  n card : 21h00 (estimée) — RMC Sport\, UFC Fight Pass\n\nMain event : 
  George Hardwick vs Gavin Hughes (Poids légers)\nCo-main : Justin Burlins
- on vs Farshad Nazarnia (Poids moyens)\nJack Foote vs Unknown Fighter (Poi
- ds coqs)\nChris Bungard vs Leon Aliu (Poids mi-moyens)\nMilad Ahady vs Al
- exander O'Sullivan (Poids plumes)\nMichael Blair vs Thomas Paull (Poids l
- égers)\nhttps://www.sherdog.com/events/CW-216-Cage-Warriors-216-Newcastl
- e-114629
+ on vs Farshad Nazarnia (Poids moyens)\nJack Foote vs Sofian Bougamoun (Po
+ ids coqs)\nMichael Blair vs Thomas Paull (Poids légers)\nStevie Lee vs C
+ ristiano Oliveira (Poids plumes)\nJoshua Abraham vs Miguel Haro (Poids pl
+ umes)\nhttps://www.sherdog.com/events/CW-216-Cage-Warriors-216-Newcastle-
+ 114629
 END:VEVENT
 BEGIN:VEVENT
 UID:cagewarriors-2027-04-03-cage-warriors@calendrier-mma
-DTSTAMP:20261116T060341Z
+DTSTAMP:20261123T060252Z
 DTSTART:20270403T160000Z
 DTEND:20270403T210000Z
 SUMMARY:[Cage Warriors] Cage Warriors : Seville

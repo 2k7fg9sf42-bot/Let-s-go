@@ -8,24 +8,8 @@ X-WR-TIMEZONE:Europe/Paris
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:ares-2026-11-20-ares-45@calendrier-mma
-DTSTAMP:20261116T060341Z
-DTSTART:20261120T183000Z
-DTEND:20261120T223000Z
-SUMMARY:[ARES] ARES 45 : Zebo vs. Baki 2
-LOCATION:Adidas Arena\, Paris\, France
-DESCRIPTION:Zebo vs. Baki 2\nPrelims : 19h30 (estimée) — Twitch Canal+
-  (gratuit)\nMain card : 20h30 (estimée) — Canal+ Sport 360\n\nMain eve
- nt : Jordan Zebo vs Baissangour Chamsoudinov (Poids mi-moyens ★ titre)\
- nCo-main : Ghassen Jbalia vs Modibo Diakite (Poids coqs)\nAmir Aliev vs M
- atheus Malta (138lb Catchweight)\nNimo Djagbo vs Sidney Aguero (176lb Cat
- chweight)\nMarvin Caperan vs Bruno Pudins (Poids mi-moyens)\nSarah Moussa
- ddak vs Dina da Silva Barbosa (Poids pailles)\nhttps://www.sherdog.com/ev
- ents/ARES-45-Zebo-vs-Baki-2-112453
-END:VEVENT
-BEGIN:VEVENT
 UID:ares-2026-12-11-ares-46@calendrier-mma
-DTSTAMP:20261116T060341Z
+DTSTAMP:20261123T060252Z
 DTSTART:20261211T183000Z
 DTEND:20261211T223000Z
 SUMMARY:[ARES] ARES 46 : Jorand vs. Jendrasik
@@ -41,14 +25,15 @@ DESCRIPTION:Jorand vs. Jendrasik\nPrelims : 19h30 (estimée) — Twitch C
 END:VEVENT
 BEGIN:VEVENT
 UID:ares-2027-01-16-ares-47@calendrier-mma
-DTSTAMP:20261116T060341Z
+DTSTAMP:20261123T060252Z
 DTSTART:20270116T183000Z
 DTEND:20270116T223000Z
 SUMMARY:[ARES] ARES 47 : Masmoudi vs. Oudelha
 LOCATION:Marseille Sports Palace\, Marseille\, France
 DESCRIPTION:Masmoudi vs. Oudelha\nPrelims : 19h30 (estimée) — Twitch C
  anal+ (gratuit)\nMain card : 20h30 (estimée) — Canal+ Sport 360\n\nMai
- n event : Walid Masmoudi vs Ghiles Oudelha (Poids légers ★ titre)\nhtt
- ps://www.sherdog.com/events/ARES-47-Masmoudi-vs-Oudelha-115377
+ n event : Walid Masmoudi vs Ghiles Oudelha (Poids légers ★ titre)\nCo-
+ main : Akhmed Amaev vs Sami Yahia (Poids mouches ★ titre)\nhttps://www.
+ sherdog.com/events/ARES-47-Masmoudi-vs-Oudelha-115377
 END:VEVENT
 END:VCALENDAR
