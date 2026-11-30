@@ -8,40 +8,8 @@ X-WR-TIMEZONE:Europe/Paris
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:cagewarriors-2026-11-27-cage-warriors-214@calendrier-mma
-DTSTAMP:20261123T060252Z
-DTSTART:20261127T180000Z
-DTEND:20261127T230000Z
-SUMMARY:[Cage Warriors] Cage Warriors 214 : Unplugged
-LOCATION:BEC Arena\, Manchester\, Angleterre
-DESCRIPTION:Unplugged\nPrelims : 19h00 (estimée) — UFC Fight Pass\nMai
- n card : 21h00 (estimée) — RMC Sport\, UFC Fight Pass\n\nMain event : 
- Alexander Loof vs Oscar Ownsworth (Poids plumes)\nCo-main : Michael Pagan
- i vs Yusuf Ali-Taleb (Poids mi-moyens)\nTanio Pagliariccio vs Igor Wojtas
-  (Poids mouches)\nJordan O'Neill vs Christopher Bajo (Poids mi-moyens)\nE
- lsa Cerezo vs Chloe Crozier (Poids mouches)\nJake McHugh vs Lior Yasnogor
- odsky (Poids plumes)\nhttps://www.sherdog.com/events/CW-214-Cage-Warriors
- -214-Unplugged-114549
-END:VEVENT
-BEGIN:VEVENT
-UID:cagewarriors-2026-11-28-cage-warriors-215@calendrier-mma
-DTSTAMP:20261123T060252Z
-DTSTART:20261128T180000Z
-DTEND:20261128T230000Z
-SUMMARY:[Cage Warriors] Cage Warriors 215 : Manchester
-LOCATION:BEC Arena\, Manchester\, Angleterre
-DESCRIPTION:Manchester\nPrelims : 19h00 (estimée) — UFC Fight Pass\nMa
- in card : 21h00 (estimée) — RMC Sport\, UFC Fight Pass\n\nMain event :
-  Ieuan Davies vs Jordan Vucenic (Poids légers ★ titre)\nCo-main : Shay
-  Ingram vs Steffen Rossevatn (Poids mi-moyens)\nTeddy Adlington-Stringer 
- vs Stefano Catacoli (Poids légers)\nNathan Fletcher vs Anderson Souza So
- ares (Poids coqs)\nAdam Cullen vs Jefferson Andre (Poids légers)\nJack H
- umphries vs Joao Antonio (140lb Catchweight)\nhttps://www.sherdog.com/eve
- nts/CW-215-Cage-Warriors-215-Manchester-114550
-END:VEVENT
-BEGIN:VEVENT
 UID:cagewarriors-2026-12-05-cage-warriors-216@calendrier-mma
-DTSTAMP:20261123T060252Z
+DTSTAMP:20261130T061212Z
 DTSTART:20261205T180000Z
 DTEND:20261205T230000Z
 SUMMARY:[Cage Warriors] Cage Warriors 216 : Newcastle
@@ -56,14 +24,69 @@ DESCRIPTION:Newcastle\nPrelims : 19h00 (estimée) — UFC Fight Pass\nMai
  114629
 END:VEVENT
 BEGIN:VEVENT
-UID:cagewarriors-2027-04-03-cage-warriors@calendrier-mma
-DTSTAMP:20261123T060252Z
+UID:cagewarriors-2027-02-27-cage-warriors-217@calendrier-mma
+DTSTAMP:20261130T061212Z
+DTSTART:20270227T170000Z
+DTEND:20270227T220000Z
+SUMMARY:[Cage Warriors] Cage Warriors 217 : Rome
+LOCATION:Rome\, Italie
+DESCRIPTION:Rome\nPrelims : 18h00 (estimée) — UFC Fight Pass\nMain car
+ d : 20h00 (estimée) — RMC Sport\, UFC Fight Pass\nhttps://www.sherdog.
+ com/events/CW-217-Cage-Warriors-217-Rome-115581
+END:VEVENT
+BEGIN:VEVENT
+UID:cagewarriors-2027-03-06-cage-warriors-218@calendrier-mma
+DTSTAMP:20261130T061212Z
+DTSTART:20270306T180000Z
+DTEND:20270306T230000Z
+SUMMARY:[Cage Warriors] Cage Warriors 218 : Dublin
+LOCATION:Dublin\, Irlande
+DESCRIPTION:Dublin\nPrelims : 19h00 (estimée) — UFC Fight Pass\nMain c
+ ard : 21h00 (estimée) — RMC Sport\, UFC Fight Pass\nhttps://www.sherdo
+ g.com/events/CW-218-Cage-Warriors-218-Dublin-115582
+END:VEVENT
+BEGIN:VEVENT
+UID:cagewarriors-2027-03-12-cage-warriors-219@calendrier-mma
+DTSTAMP:20261130T061212Z
+DTSTART:20270312T180000Z
+DTEND:20270312T230000Z
+SUMMARY:[Cage Warriors] Cage Warriors 219 : Unplugged
+LOCATION:Manchester\, Greater Manchester\, Angleterre
+DESCRIPTION:Unplugged\nPrelims : 19h00 (estimée) — UFC Fight Pass\nMai
+ n card : 21h00 (estimée) — RMC Sport\, UFC Fight Pass\nhttps://www.she
+ rdog.com/events/CW-219-Cage-Warriors-219-Unplugged-115583
+END:VEVENT
+BEGIN:VEVENT
+UID:cagewarriors-2027-03-13-cage-warriors-220@calendrier-mma
+DTSTAMP:20261130T061212Z
+DTSTART:20270313T180000Z
+DTEND:20270313T230000Z
+SUMMARY:[Cage Warriors] Cage Warriors 220 : Manchester
+LOCATION:Manchester\, Greater Manchester\, Angleterre
+DESCRIPTION:Manchester\nPrelims : 19h00 (estimée) — UFC Fight Pass\nMa
+ in card : 21h00 (estimée) — RMC Sport\, UFC Fight Pass\nhttps://www.sh
+ erdog.com/events/CW-220-Cage-Warriors-220-Manchester-115584
+END:VEVENT
+BEGIN:VEVENT
+UID:cagewarriors-2027-03-19-cage-warriors-221@calendrier-mma
+DTSTAMP:20261130T061212Z
+DTSTART:20270319T180000Z
+DTEND:20270319T230000Z
+SUMMARY:[Cage Warriors] Cage Warriors 221 : London
+LOCATION:London\, Greater London\, Angleterre
+DESCRIPTION:London\nPrelims : 19h00 (estimée) — UFC Fight Pass\nMain c
+ ard : 21h00 (estimée) — RMC Sport\, UFC Fight Pass\nhttps://www.sherdo
+ g.com/events/CW-221-Cage-Warriors-221-London-115585
+END:VEVENT
+BEGIN:VEVENT
+UID:cagewarriors-2027-04-03-cage-warriors-222@calendrier-mma
+DTSTAMP:20261130T061212Z
 DTSTART:20270403T160000Z
 DTEND:20270403T210000Z
-SUMMARY:[Cage Warriors] Cage Warriors : Seville
+SUMMARY:[Cage Warriors] Cage Warriors 222 : Seville
 LOCATION:Seville\, Andalusia\, Espagne
 DESCRIPTION:Seville\nPrelims : 18h00 (estimée) — UFC Fight Pass\nMain 
  card : 20h00 (estimée) — RMC Sport\, UFC Fight Pass\nhttps://www.sherd
- og.com/events/CW-Cage-Warriors-Seville-115317
+ og.com/events/CW-222-Cage-Warriors-222-Seville-115317
 END:VEVENT
 END:VCALENDAR

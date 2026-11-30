@@ -8,23 +8,8 @@ X-WR-TIMEZONE:Europe/Paris
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:hexagone-2026-11-27-hexagone-mma-49@calendrier-mma
-DTSTAMP:20261123T060252Z
-DTSTART:20261127T180000Z
-DTEND:20261127T230000Z
-SUMMARY:[Hexagone] Hexagone MMA 49
-LOCATION:Glaz Arena\, Cesson-Sevigne\, France
-DESCRIPTION:Prelims : 19h00 (estimée) — RMC Sport\nMain card : 21h00 (
- estimée) — RMC Sport 1\n\nMain event : Theo Ulrich vs Davy Gallon (Poi
- ds légers ★ titre)\nCo-main : Anthony Morel vs Tamerlan Albiekov (Poid
- s lourds ★ titre)\nAntero dos Santos vs Georges Ngoma (Poids coqs)\nVac
- lav Zemla vs Louis Banhiet (Poids mi-moyens)\nAllan Landouzy vs Benjamin 
- Molnar (Poids coqs)\nKalim Mastouri vs Mathieu Abbe (Poids mi-moyens)\nht
- tps://www.sherdog.com/events/HXMMA-49-Hexagone-MMA-49-114109
-END:VEVENT
-BEGIN:VEVENT
 UID:hexagone-2027-01-08-hexagone-mma-50@calendrier-mma
-DTSTAMP:20261123T060252Z
+DTSTAMP:20261130T061212Z
 DTSTART:20270108T180000Z
 DTEND:20270108T230000Z
 SUMMARY:[Hexagone] Hexagone MMA 50
@@ -33,5 +18,18 @@ DESCRIPTION:Prelims : 19h00 (estimée) — RMC Sport\nMain card : 21h00 (
  estimée) — RMC Sport 1\n\nMain event : Nika Kobakhidze vs Damien Lapil
  us (Poids plumes ★ titre)\nhttps://www.sherdog.com/events/HXMMA-50-Hexa
  gone-MMA-50-115351
+END:VEVENT
+BEGIN:VEVENT
+UID:hexagone-2027-02-06-hexagone-mma-51@calendrier-mma
+DTSTAMP:20261130T061212Z
+DTSTART:20270206T180000Z
+DTEND:20270206T230000Z
+SUMMARY:[Hexagone] Hexagone MMA 51
+LOCATION:Arena Futuroscope\, Poitiers\, France
+DESCRIPTION:Prelims : 19h00 (estimée) — RMC Sport\nMain card : 21h00 (
+ estimée) — RMC Sport 1\n\nMain event : Hugo Guillon vs Clement Giordan
+ engo (Poids moyens)\nCo-main : Milfa Kuenda Nicolau vs Magomed Umalov (Po
+ ids mi-moyens)\nhttps://www.sherdog.com/events/HXMMA-51-Hexagone-MMA-51-1
+ 15534
 END:VEVENT
 END:VCALENDAR

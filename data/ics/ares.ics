@@ -9,23 +9,23 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:ares-2026-12-11-ares-46@calendrier-mma
-DTSTAMP:20261123T060252Z
+DTSTAMP:20261130T061212Z
 DTSTART:20261211T183000Z
 DTEND:20261211T223000Z
-SUMMARY:[ARES] ARES 46 : Jorand vs. Jendrasik
+SUMMARY:[ARES] ARES 46 : Barboza vs. Bakhouche-Chareuf
 LOCATION:Adidas Arena\, Paris\, France
-DESCRIPTION:Jorand vs. Jendrasik\nPrelims : 19h30 (estimée) — Twitch C
- anal+ (gratuit)\nMain card : 20h30 (estimée) — Canal+ Sport 360\n\nMai
- n event : Jade Jorand vs Kinga Jendrasik (Poids pailles ★ titre)\nCo-ma
- in : Alexis Nicolas vs Bilal Bakhouche-Chareuf (Poids mi-moyens)\nJean Ma
- gny vs Kevin Cadoni (Poids mi-moyens)\nAndrii Misiuk vs Giresse Cabral Ts
- ague (Poids légers)\nDjihad Hireche-Baghdad vs Viktor Jankovic (Poids pl
- umes)\nBogdan Ozdoev vs Axel Djarallah (Poids légers)\nhttps://www.sherd
- og.com/events/ARES-46-Jorand-vs-Jendrasik-114552
+DESCRIPTION:Barboza vs. Bakhouche-Chareuf\nPrelims : 19h30 (estimée) —
+  Twitch Canal+ (gratuit)\nMain card : 20h30 (estimée) — Canal+ Sport 3
+ 60\n\nMain event : Alexis Nicolas vs Bilal Bakhouche-Chareuf (Poids mi-mo
+ yens)\nCo-main : Jade Jorand vs Kinga Jendrasik (Poids pailles ★ titre)
+ \nJean Magny vs Kevin Cadoni (Poids mi-moyens)\nBogdan Ozdoev vs Axel Dja
+ rallah (Poids légers)\nAssita Ouattara vs Ghita Chafik (Poids pailles)\n
+ Andrii Misiuk vs Giresse Cabral Tsague (Poids légers)\nhttps://www.sherd
+ og.com/events/ARES-46-Barboza-vs-BakhoucheChareuf-114552
 END:VEVENT
 BEGIN:VEVENT
 UID:ares-2027-01-16-ares-47@calendrier-mma
-DTSTAMP:20261123T060252Z
+DTSTAMP:20261130T061212Z
 DTSTART:20270116T183000Z
 DTEND:20270116T223000Z
 SUMMARY:[ARES] ARES 47 : Masmoudi vs. Oudelha
@@ -33,7 +33,10 @@ LOCATION:Marseille Sports Palace\, Marseille\, France
 DESCRIPTION:Masmoudi vs. Oudelha\nPrelims : 19h30 (estimée) — Twitch C
  anal+ (gratuit)\nMain card : 20h30 (estimée) — Canal+ Sport 360\n\nMai
  n event : Walid Masmoudi vs Ghiles Oudelha (Poids légers ★ titre)\nCo-
- main : Akhmed Amaev vs Sami Yahia (Poids mouches ★ titre)\nhttps://www.
+ main : Akhmed Amaev vs Sami Yahia (Poids mouches ★ titre)\nVincent del 
+ Guerra vs Chequina Noso Pedro (176lb Catchweight)\nMelissa Nebbache vs Cl
+ ara Ricignuolo (Poids mouches)\nAbdoulaye Dione vs Ulysse Obame Ndong (Po
+ ids plumes)\nCorentin Roux vs Ibrahima N'Diaye (Poids coqs)\nhttps://www.
  sherdog.com/events/ARES-47-Masmoudi-vs-Oudelha-115377
 END:VEVENT
 END:VCALENDAR
