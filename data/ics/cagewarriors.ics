@@ -8,24 +8,8 @@ X-WR-TIMEZONE:Europe/Paris
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:cagewarriors-2026-12-05-cage-warriors-216@calendrier-mma
-DTSTAMP:20261130T061212Z
-DTSTART:20261205T180000Z
-DTEND:20261205T230000Z
-SUMMARY:[Cage Warriors] Cage Warriors 216 : Newcastle
-LOCATION:Vertu Motors Arena\, Newcastle upon Tyne\, Angleterre
-DESCRIPTION:Newcastle\nPrelims : 19h00 (estimée) — UFC Fight Pass\nMai
- n card : 21h00 (estimée) — RMC Sport\, UFC Fight Pass\n\nMain event : 
- George Hardwick vs Gavin Hughes (Poids légers)\nCo-main : Justin Burlins
- on vs Farshad Nazarnia (Poids moyens)\nJack Foote vs Sofian Bougamoun (Po
- ids coqs)\nMichael Blair vs Thomas Paull (Poids légers)\nStevie Lee vs C
- ristiano Oliveira (Poids plumes)\nJoshua Abraham vs Miguel Haro (Poids pl
- umes)\nhttps://www.sherdog.com/events/CW-216-Cage-Warriors-216-Newcastle-
- 114629
-END:VEVENT
-BEGIN:VEVENT
 UID:cagewarriors-2027-02-27-cage-warriors-217@calendrier-mma
-DTSTAMP:20261130T061212Z
+DTSTAMP:20261207T060935Z
 DTSTART:20270227T170000Z
 DTEND:20270227T220000Z
 SUMMARY:[Cage Warriors] Cage Warriors 217 : Rome
@@ -36,7 +20,7 @@ DESCRIPTION:Rome\nPrelims : 18h00 (estimée) — UFC Fight Pass\nMain car
 END:VEVENT
 BEGIN:VEVENT
 UID:cagewarriors-2027-03-06-cage-warriors-218@calendrier-mma
-DTSTAMP:20261130T061212Z
+DTSTAMP:20261207T060935Z
 DTSTART:20270306T180000Z
 DTEND:20270306T230000Z
 SUMMARY:[Cage Warriors] Cage Warriors 218 : Dublin
@@ -47,7 +31,7 @@ DESCRIPTION:Dublin\nPrelims : 19h00 (estimée) — UFC Fight Pass\nMain c
 END:VEVENT
 BEGIN:VEVENT
 UID:cagewarriors-2027-03-12-cage-warriors-219@calendrier-mma
-DTSTAMP:20261130T061212Z
+DTSTAMP:20261207T060935Z
 DTSTART:20270312T180000Z
 DTEND:20270312T230000Z
 SUMMARY:[Cage Warriors] Cage Warriors 219 : Unplugged
@@ -58,7 +42,7 @@ DESCRIPTION:Unplugged\nPrelims : 19h00 (estimée) — UFC Fight Pass\nMai
 END:VEVENT
 BEGIN:VEVENT
 UID:cagewarriors-2027-03-13-cage-warriors-220@calendrier-mma
-DTSTAMP:20261130T061212Z
+DTSTAMP:20261207T060935Z
 DTSTART:20270313T180000Z
 DTEND:20270313T230000Z
 SUMMARY:[Cage Warriors] Cage Warriors 220 : Manchester
@@ -69,7 +53,7 @@ DESCRIPTION:Manchester\nPrelims : 19h00 (estimée) — UFC Fight Pass\nMa
 END:VEVENT
 BEGIN:VEVENT
 UID:cagewarriors-2027-03-19-cage-warriors-221@calendrier-mma
-DTSTAMP:20261130T061212Z
+DTSTAMP:20261207T060935Z
 DTSTART:20270319T180000Z
 DTEND:20270319T230000Z
 SUMMARY:[Cage Warriors] Cage Warriors 221 : London
@@ -80,7 +64,7 @@ DESCRIPTION:London\nPrelims : 19h00 (estimée) — UFC Fight Pass\nMain c
 END:VEVENT
 BEGIN:VEVENT
 UID:cagewarriors-2027-04-03-cage-warriors-222@calendrier-mma
-DTSTAMP:20261130T061212Z
+DTSTAMP:20261207T060935Z
 DTSTART:20270403T160000Z
 DTEND:20270403T210000Z
 SUMMARY:[Cage Warriors] Cage Warriors 222 : Seville

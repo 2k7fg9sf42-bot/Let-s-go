@@ -9,19 +9,23 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:hexagone-2027-01-08-hexagone-mma-50@calendrier-mma
-DTSTAMP:20261130T061212Z
+DTSTAMP:20261207T060935Z
 DTSTART:20270108T180000Z
 DTEND:20270108T230000Z
 SUMMARY:[Hexagone] Hexagone MMA 50
 LOCATION:Zenith Paris - La Villette\, Paris\, France
 DESCRIPTION:Prelims : 19h00 (estimée) — RMC Sport\nMain card : 21h00 (
  estimée) — RMC Sport 1\n\nMain event : Nika Kobakhidze vs Damien Lapil
- us (Poids plumes ★ titre)\nhttps://www.sherdog.com/events/HXMMA-50-Hexa
- gone-MMA-50-115351
+ us (Poids plumes ★ titre)\nCo-main : Samba Sima vs Batsukh Uuganbayar (
+ Poids mouches)\nRomain Debienne vs Christopher Drouillard-Odena (Poids mi
+ -moyens)\nOliver Buendia vs William Sifran (Poids moyens)\nMouhamed Gueye
+  vs Danny Hartwell (Poids mi-lourds)\nIhsan Guerard vs Hordy Tandala (Poi
+ ds plumes)\nhttps://www.sherdog.com/events/HXMMA-50-Hexagone-MMA-50-11535
+ 1
 END:VEVENT
 BEGIN:VEVENT
 UID:hexagone-2027-02-06-hexagone-mma-51@calendrier-mma
-DTSTAMP:20261130T061212Z
+DTSTAMP:20261207T060935Z
 DTSTART:20270206T180000Z
 DTEND:20270206T230000Z
 SUMMARY:[Hexagone] Hexagone MMA 51
@@ -29,7 +33,8 @@ LOCATION:Arena Futuroscope\, Poitiers\, France
 DESCRIPTION:Prelims : 19h00 (estimée) — RMC Sport\nMain card : 21h00 (
  estimée) — RMC Sport 1\n\nMain event : Hugo Guillon vs Clement Giordan
  engo (Poids moyens)\nCo-main : Milfa Kuenda Nicolau vs Magomed Umalov (Po
- ids mi-moyens)\nhttps://www.sherdog.com/events/HXMMA-51-Hexagone-MMA-51-1
- 15534
+ ids mi-moyens)\nYassine Boughanem vs Mahamadou Soukouna (Poids mi-moyens)
+ \nElie Caille vs Axel Nobou (Poids mi-moyens)\nhttps://www.sherdog.com/ev
+ ents/HXMMA-51-Hexagone-MMA-51-115534
 END:VEVENT
 END:VCALENDAR
