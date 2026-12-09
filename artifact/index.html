@@ -413,7 +413,7 @@ dialog.sheet::backdrop { background: rgba(5, 7, 10, .6); backdrop-filter: blur(3
     <footer class="foot muted small">
       <p>Les combattants <strong>francophones</strong> sont écrits en gras.</p>
       <p>Horaires en <strong>heure de Paris</strong>. Les heures marquées <span class="est">≈</span> sont estimées d'après les habitudes de l'organisation (la source ne donne que la date) : vérifie la semaine de l'événement.</p>
-      <p>Les chaînes sont celles de la France et peuvent changer d'une soirée à l'autre. Données : <a href="https://www.espn.com/mma/schedule" target="_blank" rel="noopener">ESPN</a> (UFC, PFL) et <a href="https://www.sherdog.com/events" target="_blank" rel="noopener">Sherdog</a> (autres organisations). Mise à jour automatique chaque lundi.</p>
+      <p>Les chaînes sont celles de la France et peuvent changer d'une soirée à l'autre. Données : <a href="https://www.espn.com/mma/schedule" target="_blank" rel="noopener">ESPN</a> (UFC, PFL) et <a href="https://www.sherdog.com/events" target="_blank" rel="noopener">Sherdog</a> (autres organisations). MAJ automatique chaque lundi.</p>
     </footer>
   </main>
 
@@ -1091,7 +1091,7 @@ dialog.sheet::backdrop { background: rgba(5, 7, 10, .6); backdrop-filter: blur(3
       ),
       el("h3", {}, "Comment faire"),
       el("ul", { class: "howto" }, order),
-      el("p", { class: "muted small" }, "Google Agenda vérifie les mises à jour environ une fois par jour : un changement peut mettre quelques heures à apparaître."),
+      el("p", { class: "muted small" }, "Google Agenda vérifie les MAJ environ une fois par jour : un changement peut mettre quelques heures à apparaître."),
     );
     dlg.showModal();
   }
@@ -1116,7 +1116,7 @@ dialog.sheet::backdrop { background: rgba(5, 7, 10, .6); backdrop-filter: blur(3
     const g = state.data?.generated_at ? new Date(state.data.generated_at) : null;
     const failed = Object.entries(state.data?.status || {}).filter(([, v]) => !v.ok).map(([k]) => orgName(k));
     $("#updated").textContent = g
-      ? `Mis à jour ${fUpdated.format(g)}${failed.length ? ` · source indisponible : ${failed.join(", ")}` : ""}`
+      ? `MAJ ${fUpdated.format(g)}${failed.length ? ` · source indisponible : ${failed.join(", ")}` : ""}`
       : "";
   }
 

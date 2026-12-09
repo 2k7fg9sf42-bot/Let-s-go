@@ -656,7 +656,7 @@
       ),
       el("h3", {}, "Comment faire"),
       el("ul", { class: "howto" }, order),
-      el("p", { class: "muted small" }, "Google Agenda vérifie les mises à jour environ une fois par jour : un changement peut mettre quelques heures à apparaître."),
+      el("p", { class: "muted small" }, "Google Agenda vérifie les MAJ environ une fois par jour : un changement peut mettre quelques heures à apparaître."),
     );
     dlg.showModal();
   }
@@ -681,7 +681,7 @@
     const g = state.data?.generated_at ? new Date(state.data.generated_at) : null;
     const failed = Object.entries(state.data?.status || {}).filter(([, v]) => !v.ok).map(([k]) => orgName(k));
     $("#updated").textContent = g
-      ? `Mis à jour ${fUpdated.format(g)}${failed.length ? ` · source indisponible : ${failed.join(", ")}` : ""}`
+      ? `MAJ ${fUpdated.format(g)}${failed.length ? ` · source indisponible : ${failed.join(", ")}` : ""}`
       : "";
   }
 
