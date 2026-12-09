@@ -44,6 +44,12 @@ Chaque lundi à 5 h UTC, `scripts/update.py` :
 
 Si une source est en panne, les événements déjà connus sont conservés.
 
+**Si GitHub n'arrive pas à publier le site** (ça arrive : « Deployment failed, try again later »), la MAJ est retentée automatiquement :
+- lundi, 30 min puis 1 h après le premier essai, puis 4 essais espacés de 4 h ;
+- toujours en échec : même calendrier le mardi.
+
+Chaque essai vérifie d'abord si la MAJ de la semaine a déjà réussi, et s'arrête tout de suite si c'est le cas.
+
 Pour lancer une mise à jour à la main : onglet **Actions** → **Run workflow**. En local : `python3 scripts/update.py` (Python 3.9 ou plus récent, aucune dépendance).
 
 ## Fiabilité des infos

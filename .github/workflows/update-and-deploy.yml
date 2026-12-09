@@ -1,10 +1,27 @@
 name: Mise à jour et publication
 
 on:
-  # Chaque lundi à 05h00 UTC (06h00 ou 07h00 à Paris)
+  # Heures en UTC (Paris = UTC+1 en hiver, UTC+2 en été).
   schedule:
+    # Lundi 05h00 : MAJ de la semaine
     - cron: "0 5 * * 1"
-  # Bouton « Run workflow » dans l'onglet Actions pour lancer une mise à jour à la main
+    # Si elle a échoué : nouvel essai 30 min plus tard, puis 1 h plus tard
+    - cron: "30 5 * * 1"
+    - cron: "30 6 * * 1"
+    # Toujours en échec : 4 essais espacés de 4 h
+    - cron: "30 10 * * 1"
+    - cron: "30 14 * * 1"
+    - cron: "30 18 * * 1"
+    - cron: "30 22 * * 1"
+    # Toujours pas bon : on recommence le lendemain, avec le même rythme
+    - cron: "0 5 * * 2"
+    - cron: "30 5 * * 2"
+    - cron: "30 6 * * 2"
+    - cron: "30 10 * * 2"
+    - cron: "30 14 * * 2"
+    - cron: "30 18 * * 2"
+    - cron: "30 22 * * 2"
+  # Bouton « Run workflow » dans l'onglet Actions pour lancer une MAJ à la main
   workflow_dispatch:
   # Republie le site à chaque modification de la branche principale
   push:
@@ -14,14 +31,43 @@ permissions:
   contents: write
   pages: write
   id-token: write
+  actions: read
 
 concurrency:
   group: pages
   cancel-in-progress: false
 
 jobs:
+  # Un essai programmé ne sert à rien si la MAJ de la semaine a déjà réussi depuis lundi.
+  check:
+    runs-on: ubuntu-latest
+    outputs:
+      needed: ${{ steps.check.outputs.needed }}
+    steps:
+      - id: check
+        env:
+          GH_TOKEN: ${{ github.token }}
+          EVENT: ${{ github.event_name }}
+          REPO: ${{ github.repository }}
+        run: |
+          if [ "$EVENT" != "schedule" ]; then
+            echo "needed=true" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          monday=$(date -u -d "$(( $(date -u +%u) - 1 )) days ago" +%F)
+          done=$(gh api "repos/$REPO/actions/workflows/update-and-deploy.yml/runs?status=success&created=%3E%3D${monday}&per_page=100" \
+            --jq '[.workflow_runs[] | select(.event == "schedule" or .event == "workflow_dispatch")] | length')
+          if [ "$done" -gt 0 ]; then
+            echo "MAJ de la semaine déjà réussie depuis le $monday : rien à faire."
+            echo "needed=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "Pas encore de MAJ réussie depuis le $monday : on la fait."
+            echo "needed=true" >> "$GITHUB_OUTPUT"
+          fi
+
   update:
-    if: github.event_name != 'push'
+    needs: check
+    if: github.event_name != 'push' && needs.check.outputs.needed == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:
@@ -47,8 +93,8 @@ jobs:
           git push
 
   deploy:
-    needs: update
-    if: always() && (needs.update.result == 'success' || needs.update.result == 'skipped')
+    needs: [check, update]
+    if: always() && (github.event_name == 'push' || needs.update.result == 'success')
     runs-on: ubuntu-latest
     environment:
       name: github-pages
@@ -68,8 +114,8 @@ jobs:
         uses: actions/deploy-pages@v4
         continue-on-error: true
 
-      # GitHub Pages échoue parfois sans raison (« Deployment failed, try again later ») :
-      # on réessaie deux fois avant d'abandonner, pour que le site affiche bien la MAJ du jour.
+      # GitHub Pages échoue parfois sans raison (« Deployment failed, try again later »).
+      # Deux essais rapides ici ; si tout échoue, les essais programmés plus haut prennent le relais.
       - if: steps.deployment.outcome == 'failure'
         run: sleep 90
 
