@@ -8,24 +8,8 @@ X-WR-TIMEZONE:Europe/Paris
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:ares-2026-12-11-ares-46@calendrier-mma
-DTSTAMP:20261207T060935Z
-DTSTART:20261211T183000Z
-DTEND:20261211T223000Z
-SUMMARY:[ARES] ARES 46 : Barboza vs. Bakhouche-Chareuf
-LOCATION:Adidas Arena\, Paris\, France
-DESCRIPTION:Barboza vs. Bakhouche-Chareuf\nPrelims : 19h30 (estimée) —
-  Twitch Canal+ (gratuit)\nMain card : 20h30 (estimée) — Canal+ Sport 3
- 60\n\nMain event : Alexis Nicolas vs Bilal Bakhouche-Chareuf (Poids mi-mo
- yens)\nCo-main : Jade Jorand vs Noelle Grandjean (Poids pailles ★ titre
- )\nBogdan Ozdoev vs Axel Djarallah (Poids légers)\nAssita Ouattara vs Gh
- ita Chafik (Poids pailles)\nAndrii Misiuk vs Giresse Cabral Tsague (Poids
-  légers)\nDjihad Hireche-Baghdad vs Viktor Jankovic (Poids plumes)\nhttp
- s://www.sherdog.com/events/ARES-46-Barboza-vs-BakhoucheChareuf-114552
-END:VEVENT
-BEGIN:VEVENT
 UID:ares-2027-01-16-ares-47@calendrier-mma
-DTSTAMP:20261207T060935Z
+DTSTAMP:20261214T221201Z
 DTSTART:20270116T183000Z
 DTEND:20270116T223000Z
 SUMMARY:[ARES] ARES 47 : Masmoudi vs. Oudelha
@@ -41,7 +25,7 @@ DESCRIPTION:Masmoudi vs. Oudelha\nPrelims : 19h30 (estimée) — Twitch C
 END:VEVENT
 BEGIN:VEVENT
 UID:ares-2027-02-05-ares-48@calendrier-mma
-DTSTAMP:20261207T060935Z
+DTSTAMP:20261214T221201Z
 DTSTART:20270205T183000Z
 DTEND:20270205T223000Z
 SUMMARY:[ARES] ARES 48 : O'Connor vs. Diakite

@@ -8,25 +8,8 @@ X-WR-TIMEZONE:Europe/Paris
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:ufc-2026-12-12-ufc-335@calendrier-mma
-DTSTAMP:20261207T060935Z
-DTSTART:20261212T210000Z
-DTEND:20261213T050000Z
-SUMMARY:[UFC] UFC 335 : Oliveira vs. Lopes
-LOCATION:T-Mobile Arena\, Las Vegas\, États-Unis
-DESCRIPTION:Oliveira vs. Lopes\nEarly prelims : 22h00 — UFC Fight Pass\
- nPrelims : 00h00 — RMC Sport\nMain card : 03h00 — RMC Sport 1\n\nMain
-  event : Charles Oliveira vs Diego Lopes (Poids légers)\nCo-main : Alex 
- Pereira vs Sergei Pavlovich (Poids lourds)\nBrandon Moreno vs Charles Joh
- nson (Poids mouches)\nDamian Pinas vs Chris Ewert (Poids mi-lourds)\nKyle
- r Phillips vs Ethyn Ewing (Poids coqs)\nChase Hooper vs Chris Padilla (Po
- ids légers)\n\nSur certaines soirées\, une partie de la main card passe
-  aussi en clair sur RMC Découverte.\nhttps://www.espn.com/mma/fightcente
- r/_/id/600061401/league/ufc
-END:VEVENT
-BEGIN:VEVENT
 UID:ufc-2027-01-16-ufc-fight-night@calendrier-mma
-DTSTAMP:20261207T060935Z
+DTSTAMP:20261214T221201Z
 DTSTART:20270116T220000Z
 DTEND:20270117T040000Z
 SUMMARY:[UFC] UFC Fight Night : Rodriguez vs. Garcia
@@ -34,8 +17,8 @@ LOCATION:American Airlines Center\, Dallas\, États-Unis
 DESCRIPTION:Rodriguez vs. Garcia\nPrelims : 23h00 — RMC Sport\nMain car
  d : 02h00 — RMC Sport 1\n\nMain event : Yair Rodriguez vs Steve Garcia 
  (Poids plumes)\nCo-main : Daniel Rodriguez vs Roberto Soldić (Poids mi-m
- oyens)\nChidi Njokuani vs Ignacio Bahamondes (Poids mi-moyens)\nGeoff Nea
- l vs Chris Curtis (Poids mi-moyens)\nRyan Spann vs Louie Sutherland (Poid
+ oyens)\nGeoff Neal vs Chris Curtis (Poids mi-moyens)\nChidi Njokuani vs I
+ gnacio Bahamondes (Poids mi-moyens)\nRyan Spann vs Louie Sutherland (Poid
  s lourds)\nKennedy Nzechukwu vs Elisha Ellison (Poids lourds)\n\nSur cert
  aines soirées\, une partie de la main card passe aussi en clair sur RMC 
  Découverte.\nhttps://www.espn.com/mma/fightcenter/_/id/600062421/league/
@@ -43,13 +26,13 @@ DESCRIPTION:Rodriguez vs. Garcia\nPrelims : 23h00 — RMC Sport\nMain car
 END:VEVENT
 BEGIN:VEVENT
 UID:ufc-2027-01-23-ufc-fight-night@calendrier-mma
-DTSTAMP:20261207T060935Z
+DTSTAMP:20261214T221201Z
 DTSTART:20270123T220000Z
 DTEND:20270124T040000Z
-SUMMARY:[UFC] UFC Fight Night : Bonfim vs. Brady
+SUMMARY:[UFC] UFC Fight Night : Brady vs. Bonfim
 LOCATION:Meta APEX\, Las Vegas\, États-Unis
-DESCRIPTION:Bonfim vs. Brady\nPrelims : 23h00 — RMC Sport\nMain card : 
- 02h00 — RMC Sport 1\n\nMain event : Gabriel Bonfim vs Sean Brady (Poids
+DESCRIPTION:Brady vs. Bonfim\nPrelims : 23h00 — RMC Sport\nMain card : 
+ 02h00 — RMC Sport 1\n\nMain event : Sean Brady vs Gabriel Bonfim (Poids
   mi-moyens)\nCo-main : Pat Sabatini vs Vinicius Oliveira (Poids plumes)\n
  Neil Magny vs Daniil Donchenko (Poids mi-moyens)\nAzamat Bekoev vs Eric M
  cConico (Poids moyens)\nYadier del Valle vs Ezra Elliott (Poids plumes)\n
@@ -58,25 +41,24 @@ DESCRIPTION:Bonfim vs. Brady\nPrelims : 23h00 — RMC Sport\nMain card :
  //www.espn.com/mma/fightcenter/_/id/600062900/league/ufc
 END:VEVENT
 BEGIN:VEVENT
-UID:ufc-2027-01-30-ufc-336@calendrier-mma
-DTSTAMP:20261207T060935Z
-DTSTART:20270130T220000Z
+UID:ufc-2027-01-31-ufc-336@calendrier-mma
+DTSTAMP:20261214T221201Z
+DTSTART:20270131T000000Z
 DTEND:20270131T050000Z
 SUMMARY:[UFC] UFC 336 : Van vs. Kape
 LOCATION:Scotiabank Arena\, Toronto\, Canada
-DESCRIPTION:Van vs. Kape\nEarly prelims : 23h00 — UFC Fight Pass\nPreli
- ms : 01h00 — RMC Sport\nMain card : 03h00 — RMC Sport 1\n\nMain event
-  : Joshua Van vs Manel Kape (Poids mouches)\nCo-main : Carlos Prates vs M
- ichael Morales (Poids mi-moyens)\nLance Gibson Jr. vs Michael Johnson (Po
- ids légers)\nSerhiy Sidey vs Louis Lee Scott (Poids coqs)\nCam Nelson vs
-  Sean Clancy Jr. (Poids mi-moyens)\nTanner Boser vs José Montanha (Poids
-  lourds)\n\nSur certaines soirées\, une partie de la main card passe aus
- si en clair sur RMC Découverte.\nhttps://www.espn.com/mma/fightcenter/_/
- id/600062191/league/ufc
+DESCRIPTION:Van vs. Kape\nPrelims : 01h00 — RMC Sport\nMain card : 03h0
+ 0 — RMC Sport 1\n\nMain event : Joshua Van vs Manel Kape (Poids mouches
+ )\nCo-main : Carlos Prates vs Michael Morales (Poids mi-moyens)\nGable St
+ eveson vs Terrance Chatman (Poids lourds)\nLance Gibson Jr. vs Michael Jo
+ hnson (Poids légers)\nMarc-Andre Barriault vs Tresean Gore (Poids moyens
+ )\nSerhiy Sidey vs Louis Lee Scott (Poids coqs)\n\nSur certaines soirées
+ \, une partie de la main card passe aussi en clair sur RMC Découverte.\n
+ https://www.espn.com/mma/fightcenter/_/id/600062191/league/ufc
 END:VEVENT
 BEGIN:VEVENT
 UID:ufc-2027-02-06-ufc-fight-night@calendrier-mma
-DTSTAMP:20261207T060935Z
+DTSTAMP:20261214T221201Z
 DTSTART:20270206T190000Z
 DTEND:20270207T010000Z
 SUMMARY:[UFC] UFC Fight Night : Salkilld vs. Saint Denis
@@ -93,25 +75,55 @@ DESCRIPTION:Salkilld vs. Saint Denis\nPrelims : 20h00 — RMC Sport\nMain
 END:VEVENT
 BEGIN:VEVENT
 UID:ufc-2027-02-13-ufc-fight-night@calendrier-mma
-DTSTAMP:20261207T060935Z
+DTSTAMP:20261214T221201Z
 DTSTART:20270213T220000Z
-DTEND:20270214T010000Z
+DTEND:20270214T040000Z
 SUMMARY:[UFC] UFC Fight Night : Pyfer vs. Nickal
 LOCATION:Rocket Arena\, Cleveland\, États-Unis
-DESCRIPTION:Pyfer vs. Nickal\nMain card : 23h00 — RMC Sport 1\n\nMain e
- vent : Joe Pyfer vs Bo Nickal (Poids moyens)\n\nSur certaines soirées\, 
- une partie de la main card passe aussi en clair sur RMC Découverte.\nhtt
- ps://www.espn.com/mma/fightcenter/_/id/600062901/league/ufc
+DESCRIPTION:Pyfer vs. Nickal\nPrelims : 23h00 — RMC Sport\nMain card : 
+ 02h00 — RMC Sport 1\n\nMain event : Joe Pyfer vs Bo Nickal (Poids moyen
+ s)\nCo-main : Cody Garbrandt vs Carlos Vera (Poids coqs)\nJovan Leka vs T
+ homas Petersen (Poids lourds)\nTaner Trembley vs Manolo Zecchini (Poids p
+ lumes)\nMitch Raposo vs Alex Perez (Poids mouches)\nSean King III vs Olli
+ e Schmid (Poids plumes)\n\nSur certaines soirées\, une partie de la main
+  card passe aussi en clair sur RMC Découverte.\nhttps://www.espn.com/mma
+ /fightcenter/_/id/600062901/league/ufc
 END:VEVENT
 BEGIN:VEVENT
-UID:ufc-2027-02-20-ufc-337@calendrier-mma
-DTSTAMP:20261207T060935Z
-DTSTART:20270220T220000Z
-DTEND:20270221T010000Z
-SUMMARY:[UFC] UFC 337
+UID:ufc-2027-02-21-ufc-337@calendrier-mma
+DTSTAMP:20261214T221201Z
+DTSTART:20270221T020000Z
+DTEND:20270221T050000Z
+SUMMARY:[UFC] UFC 337 : Strickland vs. Imavov 2
 LOCATION:Kia Center\, Orlando\, États-Unis
-DESCRIPTION:Main card : 23h00 (estimée) — RMC Sport 1\n\nSur certaines
-  soirées\, une partie de la main card passe aussi en clair sur RMC Déco
- uverte.\nhttps://www.espn.com/mma/fightcenter/_/id/600062902/league/ufc
+DESCRIPTION:Strickland vs. Imavov 2\nMain card : 03h00 — RMC Sport 1\n\
+ nMain event : Sean Strickland vs Nassourdine Imavov (Poids moyens)\nCo-ma
+ in : Jorge Masvidal vs Mike Perry (Poids mi-moyens)\n\nSur certaines soir
+ ées\, une partie de la main card passe aussi en clair sur RMC Découvert
+ e.\nhttps://www.espn.com/mma/fightcenter/_/id/600062902/league/ufc
+END:VEVENT
+BEGIN:VEVENT
+UID:ufc-2027-02-27-ufc-fight-night@calendrier-mma
+DTSTAMP:20261214T221201Z
+DTSTART:20270227T220000Z
+DTEND:20270228T010000Z
+SUMMARY:[UFC] UFC Fight Night : Vegas
+LOCATION:Meta APEX\, Las Vegas\, États-Unis
+DESCRIPTION:Vegas\nMain card : 23h00 (estimée) — RMC Sport 1\n\nSur ce
+ rtaines soirées\, une partie de la main card passe aussi en clair sur RM
+ C Découverte.\nhttps://www.espn.com/mma/fightcenter/_/id/600063620/leagu
+ e/ufc
+END:VEVENT
+BEGIN:VEVENT
+UID:ufc-2027-03-27-ufc-fight-night@calendrier-mma
+DTSTAMP:20261214T221201Z
+DTSTART:20270327T120000Z
+DTEND:20270327T150000Z
+SUMMARY:[UFC] UFC Fight Night : Japan
+LOCATION:IG Arena\, Nagoya\, Japon
+DESCRIPTION:Japan\nMain card : 13h00 (estimée) — RMC Sport 1\n\nSur ce
+ rtaines soirées\, une partie de la main card passe aussi en clair sur RM
+ C Découverte.\nhttps://www.espn.com/mma/fightcenter/_/id/600063640/leagu
+ e/ufc
 END:VEVENT
 END:VCALENDAR
