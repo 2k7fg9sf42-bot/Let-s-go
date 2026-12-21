@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T22:11:33Z",
+ "generated_at": "2026-12-21T12:47:48Z",
  "timezone": "Europe/Paris",
  "horizon_days": 150,
  "organizations": {
@@ -50,12 +50,12 @@
   "ufc": {
    "ok": true,
    "source": "espn",
-   "count": 8
+   "count": 9
   },
   "pfl": {
    "ok": true,
    "source": "espn",
-   "count": 1
+   "count": 0
   },
   "ares": {
    "ok": true,
@@ -70,7 +70,7 @@
   "ksw": {
    "ok": true,
    "source": "sherdog",
-   "count": 2
+   "count": 1
   },
   "cagewarriors": {
    "ok": true,
@@ -79,546 +79,6 @@
   }
  },
  "events": [
-  {
-   "id": "pfl-2026-12-19-pfl-lyon",
-   "org": "pfl",
-   "name": "PFL Lyon",
-   "subtitle": "Lapilus vs. McKee",
-   "start": "2026-12-19T16:00:00Z",
-   "segments": [
-    {
-     "key": "prelims",
-     "label": "Prelims",
-     "start": "2026-12-19T16:00:00Z",
-     "estimated": false,
-     "channels": [
-      {
-       "name": "RMC Sport",
-       "free": false
-      },
-      {
-       "name": "YouTube PFL",
-       "free": true
-      }
-     ]
-    },
-    {
-     "key": "main",
-     "label": "Main card",
-     "start": "2026-12-19T20:00:00Z",
-     "estimated": false,
-     "channels": [
-      {
-       "name": "RMC Sport 1",
-       "free": false
-      }
-     ]
-    }
-   ],
-   "venue": "LDLC Arena",
-   "city": "Lyon",
-   "country": "France",
-   "fights": [
-    {
-     "a": {
-      "name": "Taylor Lapilus",
-      "record": "25-4-0",
-      "country": "France",
-      "fr": true,
-      "cc": "FR"
-     },
-     "b": {
-      "name": "Mitch McKee",
-      "record": "11-0-0",
-      "country": "USA",
-      "fr": false
-     },
-     "weight": "Poids coqs",
-     "title": false,
-     "segment": "main",
-     "main_event": true
-    },
-    {
-     "a": {
-      "name": "Boris Mbarga Atangana",
-      "record": "9-0-0",
-      "country": "Belgium",
-      "fr": true,
-      "cc": "BE"
-     },
-     "b": {
-      "name": "Bryan Battle",
-      "record": "13-3-0",
-      "country": "USA",
-      "fr": false
-     },
-     "weight": "Poids moyens",
-     "title": false,
-     "segment": "main",
-     "main_event": false
-    },
-    {
-     "a": {
-      "name": "Abdoul Abdouraguimov",
-      "record": "20-1-0",
-      "country": "France",
-      "fr": true,
-      "cc": "FR"
-     },
-     "b": {
-      "name": "Andreeas Binder",
-      "record": "12-2-0",
-      "country": "Romania",
-      "fr": false
-     },
-     "weight": "Poids mi-moyens",
-     "title": false,
-     "segment": "main",
-     "main_event": false
-    },
-    {
-     "a": {
-      "name": "Oualy Tandia",
-      "record": "6-0-0",
-      "country": "France",
-      "fr": true,
-      "cc": "FR"
-     },
-     "b": {
-      "name": "Alex Lohoré",
-      "record": "26-12-0",
-      "country": "France",
-      "fr": true,
-      "cc": "FR"
-     },
-     "weight": "",
-     "title": false,
-     "segment": "main",
-     "main_event": false
-    },
-    {
-     "a": {
-      "name": "Fabian Edwards",
-      "record": "16-5-0",
-      "country": "England",
-      "fr": false
-     },
-     "b": {
-      "name": "Ilian Bouafia",
-      "record": "8-1-0",
-      "country": "France",
-      "fr": true,
-      "cc": "FR"
-     },
-     "weight": "Poids moyens",
-     "title": false,
-     "segment": "main",
-     "main_event": false
-    },
-    {
-     "a": {
-      "name": "Baris Adiguzel",
-      "record": "10-2-0",
-      "country": "France",
-      "fr": true,
-      "cc": "FR"
-     },
-     "b": {
-      "name": "Jack Cartwright",
-      "record": "14-2-0",
-      "country": "England",
-      "fr": false
-     },
-     "weight": "Poids coqs",
-     "title": false,
-     "segment": "prelims",
-     "main_event": false
-    },
-    {
-     "a": {
-      "name": "Bafode Gassama",
-      "record": "4-0-0",
-      "country": "France",
-      "fr": true,
-      "cc": "FR"
-     },
-     "b": {
-      "name": "Coby Bradford",
-      "record": "6-4-0",
-      "country": "USA",
-      "fr": false
-     },
-     "weight": "Poids mi-lourds",
-     "title": false,
-     "segment": "prelims",
-     "main_event": false
-    },
-    {
-     "a": {
-      "name": "Dean Garnett",
-      "record": "15-4-1",
-      "country": "England",
-      "fr": false
-     },
-     "b": {
-      "name": "Bryce Meredith",
-      "record": "8-1-0",
-      "country": "USA",
-      "fr": false
-     },
-     "weight": "",
-     "title": false,
-     "segment": "prelims",
-     "main_event": false
-    },
-    {
-     "a": {
-      "name": "Mauricio Partida",
-      "record": "11-0-0",
-      "country": "Venezuela",
-      "fr": false
-     },
-     "b": {
-      "name": "Luciano Pereira",
-      "record": "16-1-0",
-      "country": "Uruguay",
-      "fr": false
-     },
-     "weight": "",
-     "title": false,
-     "segment": "prelims",
-     "main_event": false
-    },
-    {
-     "a": {
-      "name": "Brandon Brachet",
-      "record": "9-1-0",
-      "country": "France",
-      "fr": true,
-      "cc": "FR"
-     },
-     "b": {
-      "name": "Adam Meskini",
-      "record": "11-3-0",
-      "country": "France",
-      "fr": true,
-      "cc": "FR"
-     },
-     "weight": "Poids plumes",
-     "title": false,
-     "segment": "prelims",
-     "main_event": false
-    },
-    {
-     "a": {
-      "name": "Ciaran Clarke",
-      "record": "10-1-0",
-      "country": "Ireland",
-      "fr": false
-     },
-     "b": {
-      "name": "Gocha Shainidze",
-      "record": "10-0-0",
-      "country": "Georgia",
-      "fr": false
-     },
-     "weight": "Poids coqs",
-     "title": false,
-     "segment": "prelims",
-     "main_event": false
-    },
-    {
-     "a": {
-      "name": "Zakaria Hamou",
-      "record": "4-0-0",
-      "country": "France",
-      "fr": true,
-      "cc": "FR"
-     },
-     "b": {
-      "name": "Amin Bouazza",
-      "record": "4-0-0",
-      "country": "France",
-      "fr": true,
-      "cc": "FR"
-     },
-     "weight": "",
-     "title": false,
-     "segment": "prelims",
-     "main_event": false
-    },
-    {
-     "a": {
-      "name": "Lorenzo Parente",
-      "record": "4-0-0",
-      "country": "Scotland",
-      "fr": false
-     },
-     "b": {
-      "name": "Stiven Shehu",
-      "record": "4-1-0",
-      "country": "Belgium",
-      "fr": true,
-      "cc": "BE"
-     },
-     "weight": "",
-     "title": false,
-     "segment": "prelims",
-     "main_event": false
-    },
-    {
-     "a": {
-      "name": "Mathilde Aschenbrenner",
-      "record": "3-0-0",
-      "country": "France",
-      "fr": true,
-      "cc": "FR"
-     },
-     "b": {
-      "name": "Shelda Chipito",
-      "record": "2-0-0",
-      "country": "Zambia",
-      "fr": false
-     },
-     "weight": "Poids pailles (F)",
-     "title": false,
-     "segment": "prelims",
-     "main_event": false
-    }
-   ],
-   "notes": "",
-   "url": "https://www.espn.com/mma/fightcenter/_/id/600061422/league/pfl",
-   "source": "ESPN"
-  },
-  {
-   "id": "ksw-2026-12-19-ksw-124",
-   "org": "ksw",
-   "name": "KSW 124",
-   "subtitle": "Pawlak vs. Kuberski",
-   "start": "2026-12-19T19:00:00Z",
-   "segments": [
-    {
-     "key": "main",
-     "label": "Main card",
-     "start": "2026-12-19T19:00:00Z",
-     "estimated": true,
-     "channels": [
-      {
-       "name": "RMC Sport",
-       "free": false
-      }
-     ]
-    }
-   ],
-   "venue": "PreZero Arena",
-   "city": "Gliwice",
-   "country": "Pologne",
-   "fights": [
-    {
-     "a": {
-      "name": "Pawel Pawlak",
-      "record": "26-4-1",
-      "country": "Poland",
-      "fr": false
-     },
-     "b": {
-      "name": "Piotr Kuberski",
-      "record": "18-1-0",
-      "country": "Poland",
-      "fr": false
-     },
-     "weight": "Poids moyens",
-     "title": true,
-     "main_event": true,
-     "segment": "main"
-    },
-    {
-     "a": {
-      "name": "Patryk Kaczmarczyk",
-      "record": "14-3-0",
-      "country": "Poland",
-      "fr": false
-     },
-     "b": {
-      "name": "Josef Stummer",
-      "record": "8-2-0",
-      "country": "Czech Republic",
-      "fr": false
-     },
-     "weight": "Poids plumes",
-     "title": true,
-     "main_event": false,
-     "segment": "main"
-    },
-    {
-     "a": {
-      "name": "Stefan Vojcak",
-      "record": "11-2-0",
-      "country": "Slovakia",
-      "fr": false
-     },
-     "b": {
-      "name": "Artur Szpilka",
-      "record": "6-1-0",
-      "country": "Poland",
-      "fr": false
-     },
-     "weight": "Poids lourds",
-     "title": true,
-     "main_event": false,
-     "segment": "main"
-    },
-    {
-     "a": {
-      "name": "Rafal Haratyk",
-      "record": "21-6-2",
-      "country": "Poland",
-      "fr": false
-     },
-     "b": {
-      "name": "Andi Vrtacic",
-      "record": "10-3-0",
-      "country": "Croatia",
-      "fr": false
-     },
-     "weight": "Poids moyens",
-     "title": false,
-     "main_event": false,
-     "segment": "main"
-    },
-    {
-     "a": {
-      "name": "Adam Soldaev",
-      "record": "11-3-0",
-      "country": "Poland",
-      "fr": false
-     },
-     "b": {
-      "name": "Hugo Deux",
-      "record": "7-1-0",
-      "country": "France",
-      "fr": true,
-      "cc": "FR"
-     },
-     "weight": "Poids légers",
-     "title": false,
-     "main_event": false,
-     "segment": "main"
-    },
-    {
-     "a": {
-      "name": "Souheil Kaouchen",
-      "record": "3-0-0",
-      "country": "France",
-      "fr": true,
-      "cc": "FR"
-     },
-     "b": {
-      "name": "Oleksii Polishchuk",
-      "record": "15-7-0",
-      "country": "Ukraine",
-      "fr": false
-     },
-     "weight": "Poids plumes",
-     "title": false,
-     "main_event": false,
-     "segment": "main"
-    },
-    {
-     "a": {
-      "name": "Dawid Kuczmarski",
-      "record": "9-0-0",
-      "country": "Poland",
-      "fr": false
-     },
-     "b": {
-      "name": "Adam Niedzwiedz",
-      "record": "11-4-1",
-      "country": "Poland",
-      "fr": false
-     },
-     "weight": "Poids mi-moyens",
-     "title": false,
-     "main_event": false,
-     "segment": "main"
-    },
-    {
-     "a": {
-      "name": "Kacper Sochacki",
-      "record": "5-1-0",
-      "country": "Poland",
-      "fr": false
-     },
-     "b": {
-      "name": "Aleksander Winiarski",
-      "record": "4-1-0",
-      "country": "Poland",
-      "fr": false
-     },
-     "weight": "Poids mi-lourds",
-     "title": false,
-     "main_event": false,
-     "segment": "main"
-    },
-    {
-     "a": {
-      "name": "Daniel Tarchila",
-      "record": "8-4-0",
-      "country": "Moldova",
-      "fr": false
-     },
-     "b": {
-      "name": "Michal Domin",
-      "record": "7-5-0",
-      "country": "Poland",
-      "fr": false
-     },
-     "weight": "Poids plumes",
-     "title": false,
-     "main_event": false,
-     "segment": "main"
-    },
-    {
-     "a": {
-      "name": "Nazariy Yuriv",
-      "record": "2-0-0",
-      "country": "Ukraine",
-      "fr": false
-     },
-     "b": {
-      "name": "Karol Durszlewicz",
-      "record": "4-1-0",
-      "country": "Poland",
-      "fr": false
-     },
-     "weight": "Poids coqs",
-     "title": false,
-     "main_event": false,
-     "segment": "main"
-    },
-    {
-     "a": {
-      "name": "Grzegorz Kowalski",
-      "record": "1-0-0",
-      "country": "Poland",
-      "fr": false
-     },
-     "b": {
-      "name": "Jakub Cichowicz",
-      "record": "0-0-0",
-      "country": "Poland",
-      "fr": false
-     },
-     "weight": "Poids plumes",
-     "title": false,
-     "main_event": false,
-     "segment": "main"
-    }
-   ],
-   "notes": "",
-   "url": "https://www.sherdog.com/events/KSW-124-Pawlak-vs-Kuberski-114438",
-   "source": "Sherdog"
-  },
   {
    "id": "hexagone-2027-01-08-hexagone-mma-50",
    "org": "hexagone",
@@ -987,6 +447,25 @@
      "title": false,
      "main_event": false,
      "segment": "prelims"
+    },
+    {
+     "a": {
+      "name": "Vincent Yerly",
+      "record": "2-0-0",
+      "country": "Switzerland",
+      "fr": true,
+      "cc": "CH"
+     },
+     "b": {
+      "name": "Daniele Dell'Otto",
+      "record": "3-1-0",
+      "country": "Italy",
+      "fr": false
+     },
+     "weight": "Poids moyens",
+     "title": false,
+     "main_event": false,
+     "segment": "prelims"
     }
    ],
    "notes": "",
@@ -1314,6 +793,60 @@
     },
     {
      "a": {
+      "name": "Sara Luzar-Smajic",
+      "record": "7-3-0",
+      "country": "Croatia",
+      "fr": false
+     },
+     "b": {
+      "name": "Myllena Messias",
+      "record": "9-3-0",
+      "country": "Brazil",
+      "fr": false
+     },
+     "weight": "Poids coqs",
+     "title": true,
+     "main_event": false,
+     "segment": "main"
+    },
+    {
+     "a": {
+      "name": "Bartosz Kurek",
+      "record": "6-0-0",
+      "country": "Poland",
+      "fr": false
+     },
+     "b": {
+      "name": "Radoslaw Paczuski",
+      "record": "8-4-0",
+      "country": "Poland",
+      "fr": false
+     },
+     "weight": "Poids moyens",
+     "title": false,
+     "main_event": false,
+     "segment": "main"
+    },
+    {
+     "a": {
+      "name": "Ibragim Chuzhigaev",
+      "record": "19-7-0",
+      "country": "Turkey",
+      "fr": false
+     },
+     "b": {
+      "name": "Mariusz Ksiazkiewicz",
+      "record": "11-3-0",
+      "country": "Canada",
+      "fr": false
+     },
+     "weight": "Poids mi-lourds",
+     "title": false,
+     "main_event": false,
+     "segment": "main"
+    },
+    {
+     "a": {
       "name": "Jan Masek",
       "record": "3-3-0",
       "country": "Czech Republic",
@@ -1374,15 +907,15 @@
    "fights": [
     {
      "a": {
-      "name": "Sean Brady",
-      "record": "19-2-0",
-      "country": "USA",
-      "fr": false
-     },
-     "b": {
       "name": "Gabriel Bonfim",
       "record": "20-1-0",
       "country": "Brazil",
+      "fr": false
+     },
+     "b": {
+      "name": "Sean Brady",
+      "record": "19-2-0",
+      "country": "USA",
       "fr": false
      },
      "weight": "Poids mi-moyens",
@@ -1566,6 +1099,24 @@
       "fr": false
      },
      "weight": "Poids coqs (F)",
+     "title": false,
+     "segment": "prelims",
+     "main_event": false
+    },
+    {
+     "a": {
+      "name": "Damian Piwowarczyk",
+      "record": "12-4-0",
+      "country": "Poland",
+      "fr": false
+     },
+     "b": {
+      "name": "Felipe Franco",
+      "record": "11-3-0",
+      "country": "Brazil",
+      "fr": false
+     },
+     "weight": "Poids mi-lourds",
      "title": false,
      "segment": "prelims",
      "main_event": false
@@ -2213,6 +1764,43 @@
      "title": false,
      "segment": "prelims",
      "main_event": false
+    },
+    {
+     "a": {
+      "name": "Ben Johnston",
+      "record": "5-2-0",
+      "country": "Australia",
+      "fr": false
+     },
+     "b": {
+      "name": "Preston LaGrange",
+      "record": "7-1-0",
+      "country": "USA",
+      "fr": false
+     },
+     "weight": "Poids moyens",
+     "title": false,
+     "segment": "prelims",
+     "main_event": false
+    },
+    {
+     "a": {
+      "name": "Cam Rowston",
+      "record": "15-4-0",
+      "country": "Australia",
+      "fr": false
+     },
+     "b": {
+      "name": "Ismail Naurdiev",
+      "record": "26-8-0",
+      "country": "Morocco",
+      "fr": true,
+      "cc": "MA"
+     },
+     "weight": "Poids moyens",
+     "title": false,
+     "segment": "prelims",
+     "main_event": false
     }
    ],
    "notes": "Sur certaines soirées, une partie de la main card passe aussi en clair sur RMC Découverte.",
@@ -2311,6 +1899,25 @@
     },
     {
      "a": {
+      "name": "Manon Fiorot",
+      "record": "13-3-0",
+      "country": "France",
+      "fr": true,
+      "cc": "FR"
+     },
+     "b": {
+      "name": "Wang Cong",
+      "record": "10-2-0",
+      "country": "China",
+      "fr": false
+     },
+     "weight": "Poids mouches (F)",
+     "title": false,
+     "segment": "main",
+     "main_event": false
+    },
+    {
+     "a": {
       "name": "Taner Trembley",
       "record": "7-1-0",
       "country": "USA",
@@ -2324,7 +1931,7 @@
      },
      "weight": "Poids plumes",
      "title": false,
-     "segment": "main",
+     "segment": "prelims",
      "main_event": false
     },
     {
@@ -2380,6 +1987,24 @@
      "title": false,
      "segment": "prelims",
      "main_event": false
+    },
+    {
+     "a": {
+      "name": "Michal Oleksiejczuk",
+      "record": "22-10-0",
+      "country": "Poland",
+      "fr": false
+     },
+     "b": {
+      "name": "Vicente Luque",
+      "record": "24-13-1",
+      "country": "Brazil",
+      "fr": false
+     },
+     "weight": "Poids moyens",
+     "title": false,
+     "segment": "prelims",
+     "main_event": false
     }
    ],
    "notes": "Sur certaines soirées, une partie de la main card passe aussi en clair sur RMC Découverte.",
@@ -2387,12 +2012,36 @@
    "source": "ESPN"
   },
   {
-   "id": "ufc-2027-02-21-ufc-337",
+   "id": "ufc-2027-02-20-ufc-337",
    "org": "ufc",
    "name": "UFC 337",
    "subtitle": "Strickland vs. Imavov 2",
-   "start": "2027-02-21T02:00:00Z",
+   "start": "2027-02-20T22:00:00Z",
    "segments": [
+    {
+     "key": "early",
+     "label": "Early prelims",
+     "start": "2027-02-20T22:00:00Z",
+     "estimated": false,
+     "channels": [
+      {
+       "name": "UFC Fight Pass",
+       "free": false
+      }
+     ]
+    },
+    {
+     "key": "prelims",
+     "label": "Prelims",
+     "start": "2027-02-21T00:00:00Z",
+     "estimated": false,
+     "channels": [
+      {
+       "name": "RMC Sport",
+       "free": false
+      }
+     ]
+    },
     {
      "key": "main",
      "label": "Main card",
@@ -2438,13 +2087,175 @@
      },
      "b": {
       "name": "Mike Perry",
-      "record": "15-8-0",
+      "record": "15-9-0",
       "country": "USA",
       "fr": false
      },
      "weight": "Poids mi-moyens",
      "title": false,
      "segment": "main",
+     "main_event": false
+    },
+    {
+     "a": {
+      "name": "Charles Jourdain",
+      "record": "18-9-1",
+      "country": "Canada",
+      "fr": false
+     },
+     "b": {
+      "name": "Rob Font",
+      "record": "22-10-0",
+      "country": "Puerto Rico",
+      "fr": false
+     },
+     "weight": "Poids coqs",
+     "title": false,
+     "segment": "main",
+     "main_event": false
+    },
+    {
+     "a": {
+      "name": "Caio Borralho",
+      "record": "19-2-0",
+      "country": "Brazil",
+      "fr": false
+     },
+     "b": {
+      "name": "Gregory Rodrigues",
+      "record": "20-6-0",
+      "country": "Brazil",
+      "fr": false
+     },
+     "weight": "Poids moyens",
+     "title": false,
+     "segment": "main",
+     "main_event": false
+    },
+    {
+     "a": {
+      "name": "Maycee Barber",
+      "record": "15-3-0",
+      "country": "USA",
+      "fr": false
+     },
+     "b": {
+      "name": "Carli Judice",
+      "record": "7-2-0",
+      "country": "USA",
+      "fr": false
+     },
+     "weight": "Poids mouches (F)",
+     "title": false,
+     "segment": "prelims",
+     "main_event": false
+    },
+    {
+     "a": {
+      "name": "Anthony Wint",
+      "record": "9-0-0",
+      "country": "USA",
+      "fr": false
+     },
+     "b": {
+      "name": "Allen Frye Jr.",
+      "record": "7-1-0",
+      "country": "USA",
+      "fr": false
+     },
+     "weight": "Poids lourds",
+     "title": false,
+     "segment": "main",
+     "main_event": false
+    },
+    {
+     "a": {
+      "name": "Billy Quarantillo",
+      "record": "18-8-0",
+      "country": "USA",
+      "fr": false
+     },
+     "b": {
+      "name": "Adam Livingston",
+      "record": "8-1-0",
+      "country": "USA",
+      "fr": false
+     },
+     "weight": "Poids légers",
+     "title": false,
+     "segment": "early",
+     "main_event": false
+    },
+    {
+     "a": {
+      "name": "Ryan Gandra",
+      "record": "11-1-0",
+      "country": "Brazil",
+      "fr": false
+     },
+     "b": {
+      "name": "Brunno Ferreira",
+      "record": "15-5-0",
+      "country": "Brazil",
+      "fr": false
+     },
+     "weight": "Poids moyens",
+     "title": false,
+     "segment": "prelims",
+     "main_event": false
+    },
+    {
+     "a": {
+      "name": "Jessica Andrade",
+      "record": "26-15-0",
+      "country": "Brazil",
+      "fr": false
+     },
+     "b": {
+      "name": "Tina Black",
+      "record": "16-4-0",
+      "country": "Brazil",
+      "fr": false
+     },
+     "weight": "Poids pailles (F)",
+     "title": false,
+     "segment": "prelims",
+     "main_event": false
+    },
+    {
+     "a": {
+      "name": "Luis Hernandez",
+      "record": "9-0-0",
+      "country": "USA",
+      "fr": false
+     },
+     "b": {
+      "name": "Mickey Gall",
+      "record": "7-8-0",
+      "country": "USA",
+      "fr": false
+     },
+     "weight": "Poids moyens",
+     "title": false,
+     "segment": "prelims",
+     "main_event": false
+    },
+    {
+     "a": {
+      "name": "Mike Davis",
+      "record": "12-4-0",
+      "country": "USA",
+      "fr": false
+     },
+     "b": {
+      "name": "Richie Miranda",
+      "record": "13-2-0",
+      "country": "USA",
+      "fr": false
+     },
+     "weight": "Poids légers",
+     "title": false,
+     "segment": "early",
      "main_event": false
     }
    ],
@@ -2699,6 +2510,34 @@
    "notes": "",
    "url": "https://www.sherdog.com/events/CW-221-Cage-Warriors-221-London-115585",
    "source": "Sherdog"
+  },
+  {
+   "id": "ufc-2027-03-20-ufc-fight-night",
+   "org": "ufc",
+   "name": "UFC Fight Night",
+   "subtitle": "London",
+   "start": "2027-03-20T17:00:00Z",
+   "segments": [
+    {
+     "key": "main",
+     "label": "Main card",
+     "start": "2027-03-20T17:00:00Z",
+     "estimated": true,
+     "channels": [
+      {
+       "name": "RMC Sport 1",
+       "free": false
+      }
+     ]
+    }
+   ],
+   "venue": "The O2",
+   "city": "London",
+   "country": "Angleterre",
+   "fights": [],
+   "notes": "Sur certaines soirées, une partie de la main card passe aussi en clair sur RMC Découverte.",
+   "url": "https://www.espn.com/mma/fightcenter/_/id/600063764/league/ufc",
+   "source": "ESPN"
   },
   {
    "id": "ufc-2027-03-27-ufc-fight-night",

@@ -7,19 +7,4 @@ X-WR-CALNAME:FIGHTLY — PFL
 X-WR-TIMEZONE:Europe/Paris
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
-BEGIN:VEVENT
-UID:pfl-2026-12-19-pfl-lyon@calendrier-mma
-DTSTAMP:20261214T221201Z
-DTSTART:20261219T160000Z
-DTEND:20261219T230000Z
-SUMMARY:[PFL] PFL Lyon : Lapilus vs. McKee
-LOCATION:LDLC Arena\, Lyon\, France
-DESCRIPTION:Lapilus vs. McKee\nPrelims : 17h00 — RMC Sport\, YouTube PF
- L (gratuit)\nMain card : 21h00 — RMC Sport 1\n\nMain event : Taylor Lap
- ilus vs Mitch McKee (Poids coqs)\nCo-main : Boris Mbarga Atangana vs Brya
- n Battle (Poids moyens)\nAbdoul Abdouraguimov vs Andreeas Binder (Poids m
- i-moyens)\nOualy Tandia vs Alex Lohoré\nFabian Edwards vs Ilian Bouafia 
- (Poids moyens)\nBaris Adiguzel vs Jack Cartwright (Poids coqs)\nhttps://w
- ww.espn.com/mma/fightcenter/_/id/600061422/league/pfl
-END:VEVENT
 END:VCALENDAR
