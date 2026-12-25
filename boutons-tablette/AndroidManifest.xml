@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Aucune permission demandée : ni Internet, ni lecture de l'écran. -->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="fr.boutonsfaciles"
+    android:versionCode="1"
+    android:versionName="1.0">
+
+    <uses-sdk android:minSdkVersion="26" android:targetSdkVersion="33" />
+
+    <application
+        android:allowBackup="false"
+        android:icon="@mipmap/icone"
+        android:label="@string/nom_appli"
+        android:supportsRtl="false"
+        android:theme="@style/Theme">
+
+        <activity
+            android:name=".ReglagesActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <service
+            android:name=".BoutonsService"
+            android:exported="true"
+            android:label="@string/nom_appli"
+            android:permission="android.permission.BIND_ACCESSIBILITY_SERVICE">
+            <intent-filter>
+                <action android:name="android.accessibilityservice.AccessibilityService" />
+            </intent-filter>
+            <meta-data
+                android:name="android.accessibilityservice"
+                android:resource="@xml/service" />
+        </service>
+    </application>
+</manifest>

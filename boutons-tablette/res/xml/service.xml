@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- canRetrieveWindowContent="false" : le service ne peut pas lire ce qui est affiché. -->
+<accessibility-service xmlns:android="http://schemas.android.com/apk/res/android"
+    android:accessibilityFeedbackType="feedbackGeneric"
+    android:canRetrieveWindowContent="false"
+    android:description="@string/description_service"
+    android:settingsActivity="fr.boutonsfaciles.ReglagesActivity"
+    android:summary="@string/resume_service" />

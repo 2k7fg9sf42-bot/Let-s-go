@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bleu">#0D47A1</color>
+    <style name="Theme" parent="@android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:colorAccent">@color/bleu</item>
+        <item name="android:colorPrimary">@color/bleu</item>
+        <item name="android:statusBarColor">@color/bleu</item>
+        <item name="android:windowBackground">@android:color/white</item>
+    </style>
+</resources>

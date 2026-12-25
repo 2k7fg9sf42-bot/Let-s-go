@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="nom_appli">Boutons faciles</string>
+    <string name="resume_service">Affiche en permanence les boutons Retour et Quitter.</string>
+    <string name="description_service">Affiche en permanence deux gros boutons, Retour et Quitter, par-dessus toutes les applications, y compris les jeux en plein écran. Le service ne lit pas l\'écran et n\'a pas accès à Internet.</string>
+</resources>
