@@ -6,7 +6,7 @@ import android.view.Gravity;
 
 /** Réglages partagés entre l'écran de configuration et les boutons. */
 final class Reglages {
-    static final String POSITION = "position";
+    static final String POSITION = "emplacement"; // « position » en version 1.0
     static final String TAILLE = "taille";
     static final String OPACITE = "opacite";
     static final String NOM_QUITTER = "nom_quitter";
@@ -18,9 +18,8 @@ final class Reglages {
         Gravity.BOTTOM | Gravity.LEFT, Gravity.BOTTOM | Gravity.CENTER_HORIZONTAL,
         Gravity.BOTTOM | Gravity.RIGHT,
     };
-    static final int EN_BAS_AU_CENTRE = 7;
-
-    private static final int POSITION_DEFAUT = 5; // à droite, au milieu
+    private static final int PREMIER_EN_BAS = 6;
+    private static final int POSITION_DEFAUT = 8; // en bas à droite
     private static final int TAILLE_DEFAUT = 88;
     private static final int OPACITE_DEFAUT = 100;
 
@@ -34,7 +33,12 @@ final class Reglages {
         return prefs(c).getInt(POSITION, POSITION_DEFAUT);
     }
 
-    /** Côté d'un bouton, en dp. */
+    /** En bas, les boutons sont côte à côte et peu hauts, pour cacher le moins possible. */
+    static boolean enBas(Context c) {
+        return position(c) >= PREMIER_EN_BAS;
+    }
+
+    /** Côté d'un bouton carré, en dp ; les boutons du bas en sont déduits. */
     static int taille(Context c) {
         return prefs(c).getInt(TAILLE, TAILLE_DEFAUT);
     }

@@ -88,9 +88,9 @@ public class BoutonsService extends AccessibilityService
     }
 
     private View creerBoutons() {
-        boolean enLigne = Reglages.position(this) == Reglages.EN_BAS_AU_CENTRE;
         LinearLayout barre = new LinearLayout(this);
-        barre.setOrientation(enLigne ? LinearLayout.HORIZONTAL : LinearLayout.VERTICAL);
+        barre.setOrientation(
+                Reglages.enBas(this) ? LinearLayout.HORIZONTAL : LinearLayout.VERTICAL);
         barre.addView(creerBouton("Retour", R.drawable.retour, 0xFF0D47A1, GLOBAL_ACTION_BACK));
         barre.addView(creerBouton(
                 Reglages.nomQuitter(this), R.drawable.maison, 0xFFB71C1C, GLOBAL_ACTION_HOME));
@@ -99,9 +99,14 @@ public class BoutonsService extends AccessibilityService
 
     private View creerBouton(String nom, int icone, int couleur, final int action) {
         int cote = dp(Reglages.taille(this));
+        boolean enBas = Reglages.enBas(this);
+        // En bas : à peu près la hauteur de la barre d'Android, donc presque rien n'est caché.
+        int largeur = enBas ? cote * 3 / 2 : cote;
+        int hauteur = enBas ? cote * 3 / 5 : cote;
+        int tailleImage = enBas ? cote * 2 / 5 : cote / 2;
 
         Drawable image = getDrawable(icone);
-        image.setBounds(0, 0, cote / 2, cote / 2);
+        image.setBounds(0, 0, tailleImage, tailleImage);
 
         GradientDrawable fond = new GradientDrawable();
         fond.setColor(couleur);
@@ -113,11 +118,18 @@ public class BoutonsService extends AccessibilityService
         bouton.setTextColor(Color.WHITE);
         bouton.setTypeface(Typeface.DEFAULT_BOLD);
         // En pixels et non en sp : le texte tient même avec la police système au maximum.
-        bouton.setTextSize(TypedValue.COMPLEX_UNIT_PX, cote * 0.2f);
+        bouton.setTextSize(TypedValue.COMPLEX_UNIT_PX, cote * (enBas ? 0.24f : 0.2f));
         bouton.setMaxLines(1);
-        bouton.setGravity(Gravity.CENTER);
-        bouton.setCompoundDrawables(null, image, null, null);
-        bouton.setPadding(0, cote / 8, 0, cote / 10);
+        if (enBas) {
+            bouton.setGravity(Gravity.CENTER_VERTICAL);
+            bouton.setCompoundDrawables(image, null, null, null);
+            bouton.setCompoundDrawablePadding(cote / 12);
+            bouton.setPadding(cote / 8, 0, 0, 0);
+        } else {
+            bouton.setGravity(Gravity.CENTER);
+            bouton.setCompoundDrawables(null, image, null, null);
+            bouton.setPadding(0, cote / 8, 0, cote / 10);
+        }
         bouton.setBackground(new RippleDrawable(ColorStateList.valueOf(0x99FFFFFF), fond, null));
         bouton.setOnClickListener(new View.OnClickListener() {
             @Override
@@ -126,9 +138,9 @@ public class BoutonsService extends AccessibilityService
             }
         });
 
-        LinearLayout.LayoutParams lp = new LinearLayout.LayoutParams(cote, cote);
-        int marge = dp(5);
-        lp.setMargins(marge, marge, marge, marge);
+        LinearLayout.LayoutParams lp = new LinearLayout.LayoutParams(largeur, hauteur);
+        int margeVerticale = dp(enBas ? 1 : 5);
+        lp.setMargins(dp(5), margeVerticale, dp(5), margeVerticale);
         bouton.setLayoutParams(lp);
         return bouton;
     }

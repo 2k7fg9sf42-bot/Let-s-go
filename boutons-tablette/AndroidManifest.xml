@@ -2,8 +2,8 @@
 <!-- Aucune permission demandée : ni Internet, ni lecture de l'écran. -->
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
     package="fr.boutonsfaciles"
-    android:versionCode="1"
-    android:versionName="1.0">
+    android:versionCode="2"
+    android:versionName="1.1">
 
     <uses-sdk android:minSdkVersion="26" android:targetSdkVersion="33" />
 
