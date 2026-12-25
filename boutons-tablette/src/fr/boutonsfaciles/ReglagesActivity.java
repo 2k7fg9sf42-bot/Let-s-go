@@ -64,13 +64,14 @@ public class ReglagesActivity extends Activity {
         texte(actif ? "✔ Les boutons sont actifs." : "✘ Les boutons ne sont pas encore actifs.",
                 18, actif ? VERT : ROUGE, true);
         if (!actif) {
-            texte("Dans la page qui s'ouvre, touche « Boutons faciles » puis active-le.",
+            texte("Dans la page qui s'ouvre, touche « Boutons faciles », puis l'interrupteur "
+                    + "« Utiliser Boutons faciles », puis « Autoriser ».",
                     16, Color.DKGRAY, false);
         }
         bouton(actif ? "Ouvrir les paramètres d'accessibilité" : "Activer les boutons",
                 new Intent(Settings.ACTION_ACCESSIBILITY_SETTINGS));
         if (!actif) {
-            texte("Android refuse et parle de « paramètre restreint » ? Ouvre la fiche de "
+            texte("Android affiche « Paramètre restreint » ? Ouvre la fiche de "
                     + "l'appli ci-dessous, touche les 3 points ⋮ en haut à droite, puis "
                     + "« Autoriser les paramètres restreints ». Reviens ensuite ici et recommence.",
                     16, Color.DKGRAY, false);
@@ -84,8 +85,8 @@ public class ReglagesActivity extends Activity {
                             : "✘ Android peut mettre l'appli en veille au bout de quelques mois.",
                     18, protege ? VERT : ROUGE, true);
             if (!protege) {
-                texte("Dans la fiche de l'appli, tout en bas, désactive l'option qui suspend "
-                        + "l'appli quand elle n'est pas utilisée.", 16, Color.DKGRAY, false);
+                texte("Dans la fiche de l'appli, désactive "
+                        + "« Suspendre activité appli si inutilisée ».", 16, Color.DKGRAY, false);
                 bouton("Ouvrir la fiche de l'appli", ficheAppli());
             }
         }
