@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:hexagone-2027-01-08-hexagone-mma-50@calendrier-mma
-DTSTAMP:20261221T124843Z
+DTSTAMP:20261228T140144Z
 DTSTART:20270108T180000Z
 DTEND:20270108T230000Z
 SUMMARY:[Hexagone] Hexagone MMA 50
@@ -18,14 +18,14 @@ DESCRIPTION:Prelims : 19h00 (estimée) — RMC Sport\nMain card : 21h00 (
  estimée) — RMC Sport 1\n\nMain event : Nika Kobakhidze vs Damien Lapil
  us (Poids plumes ★ titre)\nCo-main : Samba Sima vs Batsukh Uuganbayar (
  Poids mouches)\nRomain Debienne vs Christopher Drouillard-Odena (Poids mi
- -moyens)\nOliver Buendia vs William Sifran (Poids moyens)\nMouhamed Gueye
-  vs Danny Hartwell (Poids mi-lourds)\nIhsan Guerard vs Hordy Tandala (Poi
- ds plumes)\nhttps://www.sherdog.com/events/HXMMA-50-Hexagone-MMA-50-11535
- 1
+ -moyens)\nThomas Dacher vs Seydou Keita (159lb Catchweight)\nMouhamed Gue
+ ye vs Danny Hartwell (Poids mi-lourds)\nOliver Buendia vs William Sifran 
+ (Poids moyens)\nhttps://www.sherdog.com/events/HXMMA-50-Hexagone-MMA-50-1
+ 15351
 END:VEVENT
 BEGIN:VEVENT
 UID:hexagone-2027-02-06-hexagone-mma-51@calendrier-mma
-DTSTAMP:20261221T124843Z
+DTSTAMP:20261228T140144Z
 DTSTART:20270206T180000Z
 DTEND:20270206T230000Z
 SUMMARY:[Hexagone] Hexagone MMA 51
@@ -35,7 +35,20 @@ DESCRIPTION:Prelims : 19h00 (estimée) — RMC Sport\nMain card : 21h00 (
  engo (Poids moyens)\nCo-main : Milfa Kuenda Nicolau vs Magomed Umalov (Po
  ids mi-moyens)\nYassine Boughanem vs Mahamadou Soukouna (Poids mi-moyens)
  \nElie Caille vs Axel Nobou (Poids mi-moyens)\nMohmad Emin Abdulkhazhiev 
- vs Geoffray Eliot (Poids mi-moyens)\nhttps://www.sherdog.com/events/HXMMA
- -51-Hexagone-MMA-51-115534
+ vs Geoffray Eliot (Poids mi-moyens)\nHaik Khodedanian vs Saber Cherifi (P
+ oids légers)\nhttps://www.sherdog.com/events/HXMMA-51-Hexagone-MMA-51-11
+ 5534
+END:VEVENT
+BEGIN:VEVENT
+UID:hexagone-2027-04-02-hexagone-mma-52@calendrier-mma
+DTSTAMP:20261228T140144Z
+DTSTART:20270402T170000Z
+DTEND:20270402T220000Z
+SUMMARY:[Hexagone] Hexagone MMA 52
+LOCATION:Zenith d'Auvergne\, Clermont-Ferrand\, France
+DESCRIPTION:Prelims : 19h00 (estimée) — RMC Sport\nMain card : 21h00 (
+ estimée) — RMC Sport 1\n\nMain event : Oceane Samson vs Veronika Zajic
+ ova (Poids pailles ★ titre)\nhttps://www.sherdog.com/events/HXMMA-52-He
+ xagone-MMA-52-115924
 END:VEVENT
 END:VCALENDAR

@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:ares-2027-01-16-ares-47@calendrier-mma
-DTSTAMP:20261221T124843Z
+DTSTAMP:20261228T140144Z
 DTSTART:20270116T183000Z
 DTEND:20270116T223000Z
 SUMMARY:[ARES] ARES 47 : Masmoudi vs. Oudelha
@@ -25,14 +25,16 @@ DESCRIPTION:Masmoudi vs. Oudelha\nPrelims : 19h30 (estimée) — Twitch C
 END:VEVENT
 BEGIN:VEVENT
 UID:ares-2027-02-05-ares-48@calendrier-mma
-DTSTAMP:20261221T124843Z
+DTSTAMP:20261228T140144Z
 DTSTART:20270205T183000Z
 DTEND:20270205T223000Z
 SUMMARY:[ARES] ARES 48 : O'Connor vs. Diakite
 LOCATION:Adidas Arenas\, Paris\, France
 DESCRIPTION:O'Connor vs. Diakite\nPrelims : 19h30 (estimée) — Twitch C
  anal+ (gratuit)\nMain card : 20h30 (estimée) — Canal+ Sport 360\n\nMai
- n event : Josh O'Connor vs Modibo Diakite (Poids plumes ★ titre)\nhttps
- ://www.sherdog.com/events/ARES-48-OConnor-vs-Diakite-115647
+ n event : Josh O'Connor vs Modibo Diakite (Poids plumes ★ titre)\nCo-ma
+ in : Lamp Toure vs Manuel Di Carlo (Poids plumes)\nLasha Gogishvili vs Wa
+ hbi Brahem (Poids coqs)\nRoy Djoko vs Denis Alimi (Poids lourds)\nhttps:/
+ /www.sherdog.com/events/ARES-48-OConnor-vs-Diakite-115647
 END:VEVENT
 END:VCALENDAR

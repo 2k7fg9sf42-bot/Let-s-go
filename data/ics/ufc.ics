@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:ufc-2027-01-16-ufc-fight-night@calendrier-mma
-DTSTAMP:20261221T124843Z
+DTSTAMP:20261228T140144Z
 DTSTART:20270116T220000Z
 DTEND:20270117T040000Z
 SUMMARY:[UFC] UFC Fight Night : Rodriguez vs. Garcia
@@ -17,32 +17,32 @@ LOCATION:American Airlines Center\, Dallas\, États-Unis
 DESCRIPTION:Rodriguez vs. Garcia\nPrelims : 23h00 — RMC Sport\nMain car
  d : 02h00 — RMC Sport 1\n\nMain event : Yair Rodriguez vs Steve Garcia 
  (Poids plumes)\nCo-main : Daniel Rodriguez vs Roberto Soldić (Poids mi-m
- oyens)\nGeoff Neal vs Chris Curtis (Poids mi-moyens)\nChidi Njokuani vs I
- gnacio Bahamondes (Poids mi-moyens)\nRyan Spann vs Louie Sutherland (Poid
- s lourds)\nKennedy Nzechukwu vs Elisha Ellison (Poids lourds)\n\nSur cert
- aines soirées\, une partie de la main card passe aussi en clair sur RMC 
- Découverte.\nhttps://www.espn.com/mma/fightcenter/_/id/600062421/league/
- ufc
+ oyens)\nChidi Njokuani vs Ignacio Bahamondes (Poids mi-moyens)\nGeoff Nea
+ l vs Chris Curtis (Poids mi-moyens)\nDiego Ferreira vs MarQuel Mederos (P
+ oids légers)\nMagomed Zaynukov vs Piero Guaylupo (Poids légers)\n\nSur 
+ certaines soirées\, une partie de la main card passe aussi en clair sur 
+ RMC Découverte.\nhttps://www.espn.com/mma/fightcenter/_/id/600062421/lea
+ gue/ufc
 END:VEVENT
 BEGIN:VEVENT
 UID:ufc-2027-01-23-ufc-fight-night@calendrier-mma
-DTSTAMP:20261221T124843Z
+DTSTAMP:20261228T140144Z
 DTSTART:20270123T220000Z
 DTEND:20270124T040000Z
 SUMMARY:[UFC] UFC Fight Night : Brady vs. Bonfim
 LOCATION:Meta APEX\, Las Vegas\, États-Unis
 DESCRIPTION:Brady vs. Bonfim\nPrelims : 23h00 — RMC Sport\nMain card : 
- 02h00 — RMC Sport 1\n\nMain event : Gabriel Bonfim vs Sean Brady (Poids
+ 02h00 — RMC Sport 1\n\nMain event : Sean Brady vs Gabriel Bonfim (Poids
   mi-moyens)\nCo-main : Pat Sabatini vs Vinicius Oliveira (Poids plumes)\n
- Neil Magny vs Daniil Donchenko (Poids mi-moyens)\nAzamat Bekoev vs Eric M
- cConico (Poids moyens)\nYadier del Valle vs Ezra Elliott (Poids plumes)\n
- Trent Miller vs Nick Klein (Poids moyens)\n\nSur certaines soirées\, une
-  partie de la main card passe aussi en clair sur RMC Découverte.\nhttps:
- //www.espn.com/mma/fightcenter/_/id/600062900/league/ufc
+ Neil Magny vs Daniil Donchenko (Poids mi-moyens)\nCurtis Blaydes vs Tyrel
+ l Fortune (Poids lourds)\nAzamat Bekoev vs Eric McConico (Poids moyens)\n
+ Yadier del Valle vs Ezra Elliott (Poids plumes)\n\nSur certaines soirées
+ \, une partie de la main card passe aussi en clair sur RMC Découverte.\n
+ https://www.espn.com/mma/fightcenter/_/id/600062900/league/ufc
 END:VEVENT
 BEGIN:VEVENT
 UID:ufc-2027-01-31-ufc-336@calendrier-mma
-DTSTAMP:20261221T124843Z
+DTSTAMP:20261228T140144Z
 DTSTART:20270131T000000Z
 DTEND:20270131T050000Z
 SUMMARY:[UFC] UFC 336 : Van vs. Kape
@@ -58,7 +58,7 @@ DESCRIPTION:Van vs. Kape\nPrelims : 01h00 — RMC Sport\nMain card : 03h0
 END:VEVENT
 BEGIN:VEVENT
 UID:ufc-2027-02-06-ufc-fight-night@calendrier-mma
-DTSTAMP:20261221T124843Z
+DTSTAMP:20261228T140144Z
 DTSTART:20270206T190000Z
 DTEND:20270207T010000Z
 SUMMARY:[UFC] UFC Fight Night : Salkilld vs. Saint Denis
@@ -75,7 +75,7 @@ DESCRIPTION:Salkilld vs. Saint Denis\nPrelims : 20h00 — RMC Sport\nMain
 END:VEVENT
 BEGIN:VEVENT
 UID:ufc-2027-02-13-ufc-fight-night@calendrier-mma
-DTSTAMP:20261221T124843Z
+DTSTAMP:20261228T140144Z
 DTSTART:20270213T220000Z
 DTEND:20270214T040000Z
 SUMMARY:[UFC] UFC Fight Night : Pyfer vs. Nickal
@@ -91,7 +91,7 @@ DESCRIPTION:Pyfer vs. Nickal\nPrelims : 23h00 — RMC Sport\nMain card :
 END:VEVENT
 BEGIN:VEVENT
 UID:ufc-2027-02-20-ufc-337@calendrier-mma
-DTSTAMP:20261221T124843Z
+DTSTAMP:20261228T140144Z
 DTSTART:20270220T220000Z
 DTEND:20270221T050000Z
 SUMMARY:[UFC] UFC 337 : Strickland vs. Imavov 2
@@ -108,7 +108,7 @@ DESCRIPTION:Strickland vs. Imavov 2\nEarly prelims : 23h00 — UFC Fight
 END:VEVENT
 BEGIN:VEVENT
 UID:ufc-2027-02-27-ufc-fight-night@calendrier-mma
-DTSTAMP:20261221T124843Z
+DTSTAMP:20261228T140144Z
 DTSTART:20270227T220000Z
 DTEND:20270228T010000Z
 SUMMARY:[UFC] UFC Fight Night : Vegas
@@ -119,8 +119,20 @@ DESCRIPTION:Vegas\nMain card : 23h00 (estimée) — RMC Sport 1\n\nSur ce
  e/ufc
 END:VEVENT
 BEGIN:VEVENT
+UID:ufc-2027-03-06-ufc-fight-night@calendrier-mma
+DTSTAMP:20261228T140144Z
+DTSTART:20270306T220000Z
+DTEND:20270307T010000Z
+SUMMARY:[UFC] UFC Fight Night : Vegas
+LOCATION:Meta APEX\, Las Vegas\, États-Unis
+DESCRIPTION:Vegas\nMain card : 23h00 (estimée) — RMC Sport 1\n\nSur ce
+ rtaines soirées\, une partie de la main card passe aussi en clair sur RM
+ C Découverte.\nhttps://www.espn.com/mma/fightcenter/_/id/600064100/leagu
+ e/ufc
+END:VEVENT
+BEGIN:VEVENT
 UID:ufc-2027-03-20-ufc-fight-night@calendrier-mma
-DTSTAMP:20261221T124843Z
+DTSTAMP:20261228T140144Z
 DTSTART:20270320T170000Z
 DTEND:20270320T200000Z
 SUMMARY:[UFC] UFC Fight Night : London
@@ -132,7 +144,7 @@ DESCRIPTION:London\nMain card : 18h00 (estimée) — RMC Sport 1\n\nSur c
 END:VEVENT
 BEGIN:VEVENT
 UID:ufc-2027-03-27-ufc-fight-night@calendrier-mma
-DTSTAMP:20261221T124843Z
+DTSTAMP:20261228T140144Z
 DTSTART:20270327T120000Z
 DTEND:20270327T150000Z
 SUMMARY:[UFC] UFC Fight Night : Japan
